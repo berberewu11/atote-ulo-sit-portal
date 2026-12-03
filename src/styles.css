@@ -1,5 +1,6 @@
-@import "tailwindcss" source(none);
+﻿@import "tailwindcss" source(none);
 @import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap');
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 @theme inline {
@@ -8,7 +9,7 @@
  --color-background:var(--background);--color-foreground:var(--foreground);--color-card:var(--card);--color-card-foreground:var(--foreground);--color-popover:var(--background);--color-popover-foreground:var(--foreground);--color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--muted);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--foreground);--color-destructive:var(--destructive);--color-destructive-foreground:var(--primary-foreground);--color-border:var(--border);--color-input:var(--border);--color-ring:var(--primary);--color-hero:var(--hero);--color-hero-foreground:var(--hero-foreground);--radius-lg:8px;--radius-md:6px;--radius-sm:4px;
 }
 :root {
- /* ── Atoti Ulo Woreda brand palette ── */
+ /* â”€â”€ Atoti Ulo Woreda brand palette â”€â”€ */
  --brand-blue:#0E4D8B;--brand-blue-hover:#093766;
  --brand-gold:#E89611;--brand-gold-alt:#D97706;
  --brand-green:#1F8A4C;
@@ -43,7 +44,7 @@
 
 .contact-social{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:14px;font-size:12px}.contact-social .social-label{color:var(--muted-foreground);margin-right:4px}.contact-social a{color:var(--primary);font-weight:600}
 
-/* Office logo — object-contain, white bg, no cropping */
+/* Office logo â€” object-contain, white bg, no cropping */
 .brand-logo-wrap{flex-shrink:0;display:flex;align-items:center;justify-content:center}
 .brand-logo{width:64px;height:64px;object-fit:contain;border-radius:50%;border:1px solid oklch(.91 .013 250);background:#fff;padding:3px;box-shadow:0 1px 4px oklch(.13 .07 255 / .12)}
 .brand-logo-footer{width:48px;height:48px;padding:2px}
@@ -91,7 +92,7 @@
 .assistant-settings{border-top:1px solid var(--border);margin-top:35px;padding-top:28px}.assistant-settings h2{font-size:22px;margin-bottom:20px}.assistant-settings form{max-width:650px}
 @media(max-width:760px){.office-assistant{right:16px;bottom:12px}.assistant-launcher{height:43px;font-size:12px}.assistant-panel{height:min(600px,calc(100dvh - 80px))}.assistant-header{padding:10px}.assistant-header h2{font-size:12px}.assistant-questions{padding:8px;gap:4px}.assistant-questions button{font-size:9px}.assistant-composer{padding:0 10px 10px}.hero-actions a{padding:0 14px}.urgent-notice a{font-size:9px}.training-aside h2{font-size:20px}}
 
-/* Staff login — sign-in / create-admin tabs */
+/* Staff login â€” sign-in / create-admin tabs */
 .staff-login-wrap{max-width:480px}
 .staff-login-tabs{display:flex;gap:4px;margin-bottom:18px;border-bottom:1px solid var(--border);padding-bottom:0}
 .staff-login-tab{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;font-size:12px;font-weight:600;background:none;border:none;border-bottom:3px solid transparent;cursor:pointer;color:var(--muted-foreground);margin-bottom:-1px;transition:color .15s}
@@ -168,7 +169,7 @@
 .timeline>div{border-top-color:var(--teal)}
 .timeline strong{color:var(--teal)}
 
-/* Heritage ribbon � deeper brand colours */
+/* Heritage ribbon ï¿½ deeper brand colours */
 .heritage-ribbon{height:5px;background:linear-gradient(90deg,var(--hero) 0%,var(--hero) 42%,var(--teal) 42%,var(--teal) 67%,var(--gold) 67%)}
 
 /* Impact stats strip */
@@ -299,7 +300,7 @@
 
 
 
-/* ── Video News ─────────────────────────────────────────────────────────── */
+/* â”€â”€ Video News â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:18px}
 .video-card{border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--card);transition:box-shadow .2s,border-color .2s}
 .video-card:hover{box-shadow:var(--shadow-card);border-color:color-mix(in oklch,var(--primary) 40%,var(--border))}
@@ -332,14 +333,14 @@
 @media(max-width:1100px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.video-grid{grid-template-columns:1fr}.video-play-glow{width:52px;height:52px}}
 
-/* ── Share buttons ───────────────────────────────────────────────────────── */
+/* â”€â”€ Share buttons â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .share-buttons{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
 .share-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:4px;font-size:10px;font-weight:700;text-decoration:none;transition:opacity .15s;line-height:1}
 .share-btn:hover{opacity:.85}
 .share-btn-fb{background:#1877f2;color:#fff}
 .share-btn-tg{background:#2aabee;color:#fff}
 
-/* ── Tender / Announcement badges ───────────────────────────────────────── */
+/* â”€â”€ Tender / Announcement badges â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .tender-tab-btn{position:relative}
 .tender-badge{font-size:8px;font-family:Manrope,sans-serif;font-weight:800;padding:2px 5px;border-radius:3px;background:var(--crimson);color:#fff;margin-left:4px;vertical-align:middle}
 .tender-notice{padding:12px 16px;background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 5px 5px 0;font-size:12px;line-height:1.75;margin-bottom:20px;color:var(--foreground)}
@@ -348,12 +349,12 @@
 /* Voice controls */
 .voice-btn{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:4px;border:none;background:transparent;color:var(--muted-foreground);cursor:pointer;padding:0;flex-shrink:0;transition:color .15s,background .15s}.voice-btn:hover{color:var(--primary);background:var(--secondary)}.voice-btn-active{color:var(--crimson)}
 
-/* ═══════════════════════════════════════════════════════════════════════════
-   INNER PAGE VISUAL UPGRADE  –  nav compression, page banners, cards
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   INNER PAGE VISUAL UPGRADE  â€“  nav compression, page banners, cards
    Applied ONLY via additive overrides so the Home page is untouched.
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
-/* ── 1. Navigation: compact single-row for 9 links ────────────────────────── */
+/* â”€â”€ 1. Navigation: compact single-row for 9 links â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .nav-links{gap:4px}
 .nav-links>a{font-size:11.5px;font-weight:600;padding:0 9px;height:48px;border-radius:6px;border-bottom:none;white-space:nowrap;transition:color .18s,background .18s}
 .nav-links>a:hover{color:var(--primary);background:var(--secondary)}
@@ -364,7 +365,7 @@
 @media(max-width:1280px){.nav-links{gap:0}.nav-links>a{padding:0 6px;font-size:11px}}
 @media(max-width:1100px){.nav-links{gap:0}.nav-links>a{padding:0 5px;font-size:10.5px}}
 
-/* ── 2. Inner page hero banner (replaces the flat muted page-intro) ─────────── */
+/* â”€â”€ 2. Inner page hero banner (replaces the flat muted page-intro) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .page-intro{
   background:linear-gradient(105deg,oklch(.10 .08 255) 0%,oklch(.16 .12 220) 55%,oklch(.20 .12 170) 100%);
   color:var(--hero-foreground);
@@ -410,12 +411,12 @@
   .page-intro p{font-size:12px}
 }
 
-/* ── 3. Page body background alternation ────────────────────────────────────── */
+/* â”€â”€ 3. Page body background alternation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .page-body{background:var(--muted);padding:40px 0 70px}
 /* individual inner sections inside page-body stay white */
 .page-body>.site-container{background:transparent}
 
-/* ── 4. Cards – richer shadows, hover glow, left accent ────────────────────── */
+/* â”€â”€ 4. Cards â€“ richer shadows, hover glow, left accent â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .news-card{border-radius:12px;border:1px solid var(--border)}
 .team-card{border-radius:12px;border-left:3px solid var(--primary);transition:box-shadow .2s,transform .2s}
 .team-card:hover{transform:translateY(-2px);box-shadow:0 12px 32px oklch(.13 .07 255 / .13)}
@@ -424,44 +425,44 @@
 .document-list{border-top:0}
 .document-icon{border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--teal));color:#fff}
 
-/* ── 5. About page value pills ──────────────────────────────────────────────── */
+/* â”€â”€ 5. About page value pills â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .value-list{gap:10px}
 .value-list span{background:var(--background);border:1px solid var(--border);border-left:3px solid var(--primary);border-radius:7px;padding:8px 14px;font-size:12px;color:var(--foreground);font-weight:600;margin-right:0}
 .value-list span:hover{border-left-color:var(--teal);background:var(--secondary)}
 .about-grid h2{color:var(--hero);font-size:22px}
 
-/* ── 6. Contact page ────────────────────────────────────────────────────────── */
+/* â”€â”€ 6. Contact page â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .contact-detail{border-radius:8px;padding:14px 16px;background:var(--background);border:1px solid var(--border);border-bottom:1px solid var(--border)}
 .contact-detail>svg{color:var(--teal)}
 .form-grid label{font-size:12px;font-weight:700;color:var(--foreground)}
 .field{border-radius:7px;padding:10px 14px;border:1.5px solid var(--border);transition:border-color .18s,box-shadow .18s}
 .field:focus{border-color:var(--primary);box-shadow:0 0 0 3px oklch(.52 .18 164 / .15)}
 
-/* ── 7. Services page cards ─────────────────────────────────────────────────── */
+/* â”€â”€ 7. Services page cards â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .svc-card{border-radius:12px}
 .svc-card-header h3{font-size:14px}
 .svc-spotlight-card{border-radius:14px;border-left-width:4px}
 
-/* ── 8. Training / Ethio Coders section ─────────────────────────────────────── */
+/* â”€â”€ 8. Training / Ethio Coders section â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .coders-card{border-radius:28px}
 
-/* ── 9. Timeline & section headings upgrade ─────────────────────────────────── */
+/* â”€â”€ 9. Timeline & section headings upgrade â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .timeline>div{border-top-color:var(--teal);background:var(--background);border-radius:10px;padding:20px;box-shadow:0 2px 10px oklch(.13 .07 255 / .06)}
 .section-heading h2{font-size:24px;font-weight:800}
 
-/* ── 10. Filter tabs & search ───────────────────────────────────────────────── */
+/* â”€â”€ 10. Filter tabs & search â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .filter-tabs button{border-radius:20px;font-size:11px;padding:6px 14px;transition:background .15s,color .15s}
 .search-input input{border-radius:8px;padding-left:40px}
 
-/* ── 11. Support / Spec form panels ─────────────────────────────────────────── */
+/* â”€â”€ 11. Support / Spec form panels â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .support-layout .form-grid{background:var(--background);padding:28px;border-radius:14px;border:1px solid var(--border);box-shadow:0 4px 18px oklch(.13 .07 255 / .07)}
 .support-aside{background:var(--background);border-radius:14px;padding:24px;border:1px solid var(--border)}
 
-/* ── 12. Category badge for announcements ───────────────────────────────────── */
+/* â”€â”€ 12. Category badge for announcements â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .category-announcement{background:var(--gold)}
 
 
-/* ═══ Executive Leadership Card ═══════════════════════════════════════════ */
+/* â•â•â• Executive Leadership Card â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .leadership-section{padding:60px 0;background:var(--muted)}
 .leadership-card{
   position:relative;
@@ -539,9 +540,9 @@
   .leadership-body{font-size:13px}
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    A) Themed Service Cards
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 /* Card colours: 1=blue, 2=gold, 3=green, 4=teal */
 :root {
@@ -585,7 +586,7 @@
   border-radius: 0 0 26px 26px;
 }
 
-/* Card 1 — blue */
+/* Card 1 â€” blue */
 .team-card:nth-child(1) {
   background: linear-gradient(165deg, color-mix(in srgb, #1F4FB5 15%, white), white 65%);
   border: 1px solid color-mix(in srgb, #1F4FB5 30%, transparent);
@@ -595,7 +596,7 @@
 .team-card:nth-child(1)::before { background: radial-gradient(circle, #1F4FB5, transparent); }
 .team-card:nth-child(1)::after  { background: linear-gradient(90deg, #1F4FB5, #4A7DE3); }
 
-/* Card 2 — gold */
+/* Card 2 â€” gold */
 .team-card:nth-child(2) {
   background: linear-gradient(165deg, color-mix(in srgb, #E0A81C 15%, white), white 65%);
   border: 1px solid color-mix(in srgb, #E0A81C 30%, transparent);
@@ -605,7 +606,7 @@
 .team-card:nth-child(2)::before { background: radial-gradient(circle, #E0A81C, transparent); }
 .team-card:nth-child(2)::after  { background: linear-gradient(90deg, #E0A81C, #F5C842); }
 
-/* Card 3 — green */
+/* Card 3 â€” green */
 .team-card:nth-child(3) {
   background: linear-gradient(165deg, color-mix(in srgb, #2F8F2A 15%, white), white 65%);
   border: 1px solid color-mix(in srgb, #2F8F2A 30%, transparent);
@@ -615,7 +616,7 @@
 .team-card:nth-child(3)::before { background: radial-gradient(circle, #2F8F2A, transparent); }
 .team-card:nth-child(3)::after  { background: linear-gradient(90deg, #2F8F2A, #52C24B); }
 
-/* Card 4 — teal */
+/* Card 4 â€” teal */
 .team-card:nth-child(4) {
   background: linear-gradient(165deg, color-mix(in srgb, #0E8F7A 15%, white), white 65%);
   border: 1px solid color-mix(in srgb, #0E8F7A 30%, transparent);
@@ -625,7 +626,7 @@
 .team-card:nth-child(4)::before { background: radial-gradient(circle, #0E8F7A, transparent); }
 .team-card:nth-child(4)::after  { background: linear-gradient(90deg, #0E8F7A, #2BBBA5); }
 
-/* Icon box — gradient square, white icon */
+/* Icon box â€” gradient square, white icon */
 .service-icon {
   width: 68px; height: 68px;
   border-radius: 22px 22px 22px 6px;
@@ -670,9 +671,9 @@
   .service-icon { width: 54px; height: 54px; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    B) Featured News Card
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .news-featured {
   grid-column: 1 / -1;
@@ -694,7 +695,7 @@
 }
 .news-featured .news-image img { object-fit: cover; height: 100%; }
 
-/* Blue→green gradient overlay at bottom */
+/* Blueâ†’green gradient overlay at bottom */
 .news-featured .news-image::after {
   content: '';
   position: absolute; inset: 0;
@@ -706,7 +707,7 @@
   );
 }
 
-/* "አዲስ ዜና" pill */
+/* "áŠ á‹²áˆµ á‹œáŠ“" pill */
 .news-featured .category {
   top: 18px; left: 18px; bottom: auto;
   background: #E0A81C;
@@ -739,7 +740,7 @@
   font-size: 10px; font-weight: 700;
 }
 
-/* 64×6px gradient bar */
+/* 64Ã—6px gradient bar */
 .news-featured .news-card-body::before {
   content: '';
   display: block;
@@ -767,7 +768,7 @@
   margin-bottom: 22px;
 }
 
-/* "ተጨማሪ ያንብቡ" button */
+/* "á‰°áŒ¨áˆ›áˆª á‹«áŠ•á‰¥á‰¡" button */
 .news-featured button {
   align-self: flex-start;
   background: #2F8F2A;
@@ -799,9 +800,9 @@
   .news-featured p { font-size: .92rem; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    C) Head of Office Message card
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .leadership-section { background: #f0f4f8; }
 
@@ -813,7 +814,7 @@
   border: 0;
 }
 
-/* ── Portrait column ── */
+/* â”€â”€ Portrait column â”€â”€ */
 .leadership-portrait-col {
   background: linear-gradient(175deg, #0F2A66 0%, #1F4FB5 55%, #163a7a 100%);
   padding: 50px 32px 42px;
@@ -852,7 +853,7 @@
   border-radius: 100px 100px 24px 24px;
   overflow: hidden;
   outline: none;
-  /* 5px lime→gold gradient border via box-shadow */
+  /* 5px limeâ†’gold gradient border via box-shadow */
   box-shadow:
     0 0 0 5px transparent,
     0 0 0 5px color-mix(in srgb, #78C93F 50%, #E0A81C 50%),
@@ -892,7 +893,7 @@
   letter-spacing: .3px;
 }
 
-/* ── Message column ── */
+/* â”€â”€ Message column â”€â”€ */
 .leadership-message-col {
   background: linear-gradient(170deg, #f4fbf4 0%, #f9fffe 60%, #fff 100%);
   padding: 48px 48px 44px 44px;
@@ -955,9 +956,9 @@
   .leadership-body { font-size: .97rem; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    D) Digital Kebele & Youth Innovation Lab cards
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .svc-spotlight { gap: 22px; }
 
@@ -975,7 +976,7 @@
 }
 .svc-spotlight-card:hover { transform: translateY(-5px); }
 
-/* Digital Kebele — green */
+/* Digital Kebele â€” green */
 .svc-spotlight-card:nth-child(1) {
   background: linear-gradient(135deg, #1B6B1B, #2F8F2A, #78C93F);
   box-shadow: 0 8px 36px rgba(47,143,42,.30);
@@ -984,7 +985,7 @@
   box-shadow: 0 16px 52px rgba(47,143,42,.40);
 }
 
-/* Youth Innovation Lab — blue */
+/* Youth Innovation Lab â€” blue */
 .svc-spotlight-card:nth-child(2) {
   background: linear-gradient(135deg, #0F2A66, #1F4FB5, #4C86EC);
   box-shadow: 0 8px 36px rgba(31,79,181,.30);
@@ -1042,7 +1043,7 @@
   max-width: 42em;
 }
 
-/* gold-underlined "ተጨማሪ ይወቁ" link — rendered via a pseudo-element since
+/* gold-underlined "á‰°áŒ¨áˆ›áˆª á‹­á‹ˆá‰" link â€” rendered via a pseudo-element since
    the data doesn't include a link; styling targets any <a> inside */
 .svc-spotlight-card a,
 .svc-spotlight-card button[class*="link"] {
@@ -1064,9 +1065,9 @@
   .svc-spotlight-card p { font-size: .94rem; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    F) Statistics band
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .stats-section {
   background: #12306B;
@@ -1141,9 +1142,9 @@
   .stats-grid,.impact-grid { padding-left:12px; padding-right:12px; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    G) Status tracker section
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .tracker-section {
   background: linear-gradient(135deg, #1F4FB5 0%, #12306B 100%);
@@ -1266,9 +1267,9 @@
   .tracker-form input,.tracker-form button { width: 100%; min-width: 0; border-radius: 10px; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    H) Footer upgrade + floating button clearance
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .site-footer {
   background: #12306B;
@@ -1285,7 +1286,7 @@
   align-items: start;
 }
 
-/* column headings — lime */
+/* column headings â€” lime */
 .footer-grid h3 {
   font-size: 11px;
   font-weight: 800;
@@ -1311,11 +1312,11 @@
 }
 .footer-grid > div > a:not(.brand):hover { color: #E0A81C; }
 
-/* icons — lime */
+/* icons â€” lime */
 .footer-grid > div > a:not(.brand) svg,
 .footer-grid p svg { color: #A6CE39; }
 
-/* "ለህዝብ አገልግሎት" tag — gold */
+/* "áˆˆáˆ…á‹á‰¥ áŠ áŒˆáˆáŒáˆŽá‰µ" tag â€” gold */
 .footer-tag { color: #E0A81C; font-size: 10px; }
 .footer-tag svg { color: #E0A81C; }
 
@@ -1357,7 +1358,7 @@
   flex-wrap: wrap;
 }
 
-/* ── Floating button clearance ───────────────────────────────────────────── */
+/* â”€â”€ Floating button clearance â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 /* AI assistant launcher sits at bottom:20px right:22px (z-45)
    Float bar sits at bottom:80px right:22px (z-44)
    Give the footer enough bottom padding so they never overlap footer text.
@@ -1381,9 +1382,9 @@
   .footer-bottom { padding-bottom: 100px; } /* clear floating buttons on mobile */
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
-   LIGHT HERO — pale green-white, 2-column, rotating logo orb
-   ═══════════════════════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   LIGHT HERO â€” pale green-white, 2-column, rotating logo orb
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .hero-light {
   position: relative;
@@ -1403,7 +1404,7 @@
   max-width: 1160px;
 }
 
-/* ── Text column ── */
+/* â”€â”€ Text column â”€â”€ */
 .hero-light-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -1476,7 +1477,7 @@
 }
 .hero-light-location svg { color: #2F8F2A; flex-shrink: 0; }
 
-/* ── Logo orb ── */
+/* â”€â”€ Logo orb â”€â”€ */
 .hero-light-orb-wrap {
   display: flex;
   justify-content: center;
@@ -1520,7 +1521,7 @@
   display: block;
 }
 
-/* ── Responsive ── */
+/* â”€â”€ Responsive â”€â”€ */
 @media(max-width:900px) {
   .hero-light-inner {
     grid-template-columns: 1fr;
@@ -1537,9 +1538,9 @@
   .hbtn { padding: 10px 18px; font-size: 12px; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
-   Floating contact buttons — restyled pills, blue phone / green others
-   ═══════════════════════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Floating contact buttons â€” restyled pills, blue phone / green others
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 .float-bar {
   position: fixed;
@@ -1603,9 +1604,9 @@
   transform: translateX(-3px);
 }
 
-/* ═══ Part 2: Orb logo contain fix + hero eyebrow label ═════════════════ */
+/* â•â•â• Part 2: Orb logo contain fix + hero eyebrow label â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
-/* Show full emblem incl. Amharic text — never cover/crop */
+/* Show full emblem incl. Amharic text â€” never cover/crop */
 .orb-logo {
   position: absolute !important;
   inset: 6% !important;
@@ -1618,7 +1619,7 @@
   display: block;
 }
 
-/* Hero eyebrow label — sentence-case, 0.9rem, bold, green */
+/* Hero eyebrow label â€” sentence-case, 0.9rem, bold, green */
 .hero-light-eyebrow {
   font-size: .9rem !important;
   font-weight: 700 !important;
@@ -1627,16 +1628,16 @@
   letter-spacing: .2px !important;
 }
 
-/* Hero H1 colour split — base blue, accent green (already in markup) */
+/* Hero H1 colour split â€” base blue, accent green (already in markup) */
 .hero-light-h1 { color: #1F4FB5 !important; }
 .hero-light-accent { color: #2F8F2A !important; }
 
-/* ═══ Part 3: AI assistant launcher — single green pill, bottom-right ═══ */
+/* â•â•â• Part 3: AI assistant launcher â€” single green pill, bottom-right â•â•â• */
 
 /* Remove float-bar wrapper positioning (bar now empty / null) */
 .float-bar { display: none !important; }
 
-/* Office assistant launcher — pill style */
+/* Office assistant launcher â€” pill style */
 .office-assistant {
   position: fixed !important;
   right: 16px !important;
@@ -1673,11 +1674,11 @@
   .assistant-launcher { font-size: .82rem !important; padding: 9px 15px !important; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    DEFINITIVE HERO-LIGHT RESET
    Overrides every competing .hero / .page-intro rule with max specificity.
-   Only the .hero-light section is targeted — nothing else changes.
-   ═══════════════════════════════════════════════════════════════════════════ */
+   Only the .hero-light section is targeted â€” nothing else changes.
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 section.hero-light,
 .hero-light {
@@ -1835,7 +1836,7 @@ section.hero-light,
   display: block !important;
 }
 
-/* ── Responsive ── */
+/* â”€â”€ Responsive â”€â”€ */
 @media(max-width:900px) {
   .hero-light-inner {
     grid-template-columns: 1fr !important;
@@ -1854,7 +1855,7 @@ section.hero-light,
   .hbtn { padding: 10px 18px !important; font-size: 12px !important; }
 }
 
-/* ═══ About page (about-* prefix) ════════════════════════════════════════ */
+/* â•â•â• About page (about-* prefix) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .about-container{max-width:1160px;margin:0 auto;padding:0 20px}
 .about-section{padding:64px 0}
 .about-section-paper{background:#F6FAF2}
@@ -1944,7 +1945,7 @@ section.hero-light,
   .about-card,.about-value-card,.about-milestone-card{transition:none!important}
 }
 
-/* ═══ Contact page (contact-* prefix) ════════════════════════════════════ */
+/* â•â•â• Contact page (contact-* prefix) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .contact-container{max-width:1160px;margin:0 auto;padding:0 20px}
 
 /* Hero */
@@ -2059,7 +2060,7 @@ section.hero-light,
   .contact-info-card,.contact-card,.contact-btn-primary,.contact-btn-blue{transition:none!important}
 }
 
-/* ═══ Service Request page (.service-page, sp-* prefix) ════════════════ */
+/* â•â•â• Service Request page (.service-page, sp-* prefix) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .service-page{background:#F6FAF2;min-height:100vh;padding-bottom:90px}
 .sp-container{max-width:1160px;margin:0 auto;padding:0 20px}
 
@@ -2163,7 +2164,7 @@ section.hero-light,
   .sp-tab,.sp-service-item,.sp-btn-green,.sp-btn-blue{transition:none!important}
 }
 
-/* ═══ Services page (.services-page, svp-* prefix) ═══════════════════════ */
+/* â•â•â• Services page (.services-page, svp-* prefix) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .services-page{background:#F6FAF2;padding-bottom:90px;min-height:100vh}
 .svp-container{max-width:1160px;margin:0 auto;padding:0 20px}
 
@@ -2254,7 +2255,7 @@ section.hero-light,
   .svp-card,.svp-chip,.svp-chevron svg{transition:none!important}
 }
 
-/* ═══ Shared PageIntro hero banner (all pages using PageIntro) ════════════ */
+/* â•â•â• Shared PageIntro hero banner (all pages using PageIntro) â•â•â•â•â•â•â•â•â•â•â•â• */
 .page-intro {
   position: relative;
   overflow: hidden;
@@ -2321,7 +2322,7 @@ section.hero-light,
   .page-intro-h1 { font-size: clamp(1.6rem, 7vw, 2.4rem); }
 }
 
-/* ═══ Projects page (.projects-page, pp-* prefix) ════════════════════════ */
+/* â•â•â• Projects page (.projects-page, pp-* prefix) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .projects-page { background: #F6FAF2; padding-bottom: 90px; min-height: 100vh; }
 .pp-container { max-width: 1160px; margin: 0 auto; padding: 64px 20px 0; }
 
@@ -2480,14 +2481,14 @@ section.hero-light,
   .pp-kpi-card,.pp-doc-card,.pp-doc-btn { transition: none !important; }
 }
 
-/* ═══ Rotating header logo ═══════════════════════════════════════════════ */
+/* â•â•â• Rotating header logo â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .header-logo { animation: logo-spin 14s linear infinite; transform-origin: 50% 50%; will-change: transform; }
 .header-logo:hover { animation-play-state: paused; }
 .brand-logo-footer.header-logo { animation: none; } /* footer logo stays still */
 @keyframes logo-spin { to { transform: rotate(360deg); } }
 @media(prefers-reduced-motion:reduce) { .header-logo { animation: none !important; } }
 
-/* ═══ 9 nav items ════════════════════════════════════════════════════════ */
+/* â•â•â• 9 nav items â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 /* Shared nav link shell */
 .nav-links > a {
@@ -2567,14 +2568,14 @@ section.hero-light,
   .nav-icon-bubble { width: 26px; height: 26px; min-width: 26px; }
   .nav-links > a { padding: 0 10px 0 5px; gap: 6px; font-size: .85rem; height: 42px; }
 }
-/* Mobile nav (stacked) — restore normal flow */
+/* Mobile nav (stacked) â€” restore normal flow */
 @media(max-width:760px) {
   .nav-links { overflow-x: visible; flex-wrap: wrap; padding: 0; }
   .nav-links > a { width: 100%; height: auto; padding: 13px 14px; border-radius: 10px !important; transform: none !important; }
   .nav-links > a:hover { transform: none !important; }
 }
 
-/* ═══ Part 1: Nav — 9 items without overlap or hidden last item ═════════ */
+/* â•â•â• Part 1: Nav â€” 9 items without overlap or hidden last item â•â•â•â•â•â•â•â•â• */
 .nav-inner { justify-content: flex-start !important; }
 .nav-links {
   display: flex !important;
@@ -2602,13 +2603,13 @@ section.hero-light,
 .nav-icon-bubble { width: 28px !important; height: 28px !important; min-width: 28px !important; }
 .nav-icon-bubble svg { width: 15px !important; height: 15px !important; }
 
-/* Wide: fit all 9 at ≥1280 */
+/* Wide: fit all 9 at â‰¥1280 */
 @media(min-width:1280px) {
   .nav-links > a { padding: 0 11px 0 5px !important; font-size: .87rem !important; gap: 6px !important; }
   .nav-icon-bubble { width: 26px !important; height: 26px !important; min-width: 26px !important; }
 }
 
-/* ═══ Part 2: Staff Login — moved to header-inner right cluster ═════════ */
+/* â•â•â• Part 2: Staff Login â€” moved to header-inner right cluster â•â•â•â•â•â•â•â•â• */
 .header-inner {
   display: flex !important;
   justify-content: space-between !important;
@@ -2686,7 +2687,7 @@ section.hero-light,
   .staff-login-icon-r { display: none !important; }
 }
 
-/* ═══ Part 3: Home news heading row ═════════════════════════════════════ */
+/* â•â•â• Part 3: Home news heading row â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 /* Scope to home-only news section heading using the existing .content-section */
 .home-news-heading-section { padding-top: 72px; }
 .home-news-heading-section .site-container { max-width: 1160px; padding: 0 20px; }
@@ -2795,10 +2796,10 @@ section.hero-light,
   .home-news-heading-section .section-heading a { align-self: flex-start; }
 }
 
-/* ═══ A) Documents page ═══════════════════════════════════════════════════ */
+/* â•â•â• A) Documents page â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .documents-page { background: #F6FAF2; padding-bottom: 90px; }
 
-/* Category tabs — same pill system as services */
+/* Category tabs â€” same pill system as services */
 .documents-page .filter-tabs {
   display: flex !important; gap: 10px !important; flex-wrap: nowrap !important;
   overflow-x: auto !important; scrollbar-width: none !important;
@@ -2864,7 +2865,7 @@ section.hero-light,
 .documents-page .document-row button:focus-visible { outline:4px solid rgba(224,168,28,.5); }
 @media(max-width:760px) { .documents-page .document-row { flex-direction:column; align-items:flex-start; } .documents-page .document-row button { width:100%; justify-content:center; } }
 
-/* ═══ B) Training page ════════════════════════════════════════════════════ */
+/* â•â•â• B) Training page â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .training-page { background: #F6FAF2; }
 .training-page .site-container.page-body { max-width:1160px; padding:48px 20px 90px; }
 .training-page .support-layout { display:grid; grid-template-columns:1.4fr .6fr; gap:28px; align-items:start; }
@@ -2914,7 +2915,7 @@ section.hero-light,
 @media(max-width:900px) { .training-page .support-layout { grid-template-columns:1fr; } .training-page .support-aside { position:static; } .training-page .form-grid { padding:24px; grid-template-columns:1fr; } }
 @media(max-width:760px) { .training-page .form-grid button[type="submit"] { width:100%; justify-content:center; } }
 
-/* ═══ C) Admin page ════════════════════════════════════════════════════════ */
+/* â•â•â• C) Admin page â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .admin-page { background:#F6FAF2; padding-bottom:90px; }
 .admin-page .site-container.page-body { max-width:1160px; padding:0 20px 0; padding-top:0; }
 
@@ -3026,7 +3027,7 @@ section.hero-light,
 @media(max-width:760px) { .admin-page .request-row { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { .admin-page .admin-row,.admin-page .request-row button,.documents-page .document-row { transition:none !important; } }
 
-/* ── Header brand text upgrade ─────────────────────────────────────────── */
+/* â”€â”€ Header brand text upgrade â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .brand strong {
   font-family: "Plus Jakarta Sans", "Noto Serif Ethiopic", serif;
   font-weight: 800;
@@ -3068,7 +3069,7 @@ section.hero-light,
   .brand small { font-size: .74rem; }
 }
 
-/* ── Footer brand text fix (overrides header gradient on dark bg) ──────── */
+/* â”€â”€ Footer brand text fix (overrides header gradient on dark bg) â”€â”€â”€â”€â”€â”€â”€â”€ */
 .brand-footer strong {
   color: #ffffff !important;
   background-image: none !important;
@@ -3099,7 +3100,7 @@ section.hero-light,
   margin-top: 16px !important;
 }
 
-/* ═══ Directorate cards (tc-* = team cards) ══════════════════════════════ */
+/* â•â•â• Directorate cards (tc-* = team cards) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .tc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
 
 .tc-card{position:relative;overflow:hidden;border-radius:28px;padding:32px 30px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 12%,#fff),#fff 62%);border:1.5px solid color-mix(in srgb,var(--c) 26%,#DDE7D6);box-shadow:0 12px 32px rgba(18,48,107,.08);transition:transform .25s,box-shadow .25s,border-color .25s;cursor:default}
@@ -3117,7 +3118,7 @@ section.hero-light,
 .tc-read-btn:hover .tc-read-arrow{background:#fff;color:var(--c);transform:translateX(3px)}
 .tc-bottom-bar{position:absolute;bottom:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--c),var(--c2));border-radius:0 0 28px 28px;pointer-events:none}
 
-/* ═══ Directorate modal ══════════════════════════════════════════════════ */
+/* â•â•â• Directorate modal â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .tc-modal{max-width:820px;border-radius:28px;overflow:auto;max-height:90vh;padding:0}
 .tc-modal-topbar{height:6px;width:100%;flex-shrink:0}
 .tc-modal-header{display:flex;align-items:flex-start;gap:16px;padding:24px 28px 0}
@@ -3147,7 +3148,7 @@ section.hero-light,
 }
 @media(prefers-reduced-motion:reduce){.tc-card,.tc-read-btn{transition:none!important}}
 
-/* ═══ Service Detail Modal (.service-detail / sd-*) ══════════════════════ */
+/* â•â•â• Service Detail Modal (.service-detail / sd-*) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .sd-backdrop{position:fixed;inset:0;background:rgba(10,24,48,.55);backdrop-filter:blur(4px);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px}
 .sd-modal{position:relative;width:100%;max-width:900px;max-height:90vh;border-radius:28px;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 64px rgba(10,24,48,.35);animation:sd-in .2s ease}
 @keyframes sd-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
@@ -3239,7 +3240,7 @@ section.hero-light,
   .sd-benefits-grid,.sd-related-grid{grid-template-columns:1fr}
 }
 
-/* ═══ Vacancy cards & apply drawer ═══════════════════════════════════════ */
+/* â•â•â• Vacancy cards & apply drawer â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .vacancy-list { display: flex; flex-direction: column; gap: 16px; }
 .vacancy-card { background: #fff; border-radius: 20px; padding: 20px 24px; border: 1.5px solid color-mix(in srgb, #D6453D 22%, #DDE7D6); box-shadow: 0 8px 22px rgba(18,48,107,.07); transition: transform .2s, box-shadow .2s; }
 .vacancy-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(214,69,61,.18); }
@@ -3301,10 +3302,10 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
   .vacancy-card-actions { flex-direction: column; }
 }
 
-/* ═══════════════════════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    VACANCY APPLY PAGE  (.vap-*)
    Route: /documents/apply/$id
-   ═══════════════════════════════════════════════════════════════════════════ */
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 /* Page wrapper */
 .vap-page { min-height: 80vh; background: #F6FAF2; }
@@ -3328,7 +3329,7 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
 /* Two-column layout */
 .vap-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 36px; align-items: start; padding: 28px 0 60px; }
 
-/* Left aside — sticky */
+/* Left aside â€” sticky */
 .vap-aside { position: sticky; top: 100px; }
 
 /* Summary card */
@@ -3376,7 +3377,7 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
 .vap-skeleton-h1 { height: 36px; width: 60%; margin: 10px 0; }
 @keyframes vap-shimmer { 0% { background-position: 100% 0 } 100% { background-position: -100% 0 } }
 
-/* ── Responsive ─────────────────────────────────────────────────────────── */
+/* â”€â”€ Responsive â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 @media (max-width: 1000px) {
   .vap-layout { grid-template-columns: 1fr; }
   .vap-aside { display: none; }           /* hidden; accordion replaces it */
@@ -3393,7 +3394,7 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
   .vap-success-card { padding: 32px 20px; }
 }
 
-/* ── Apply page: form sections ──────────────────────────────────────────── */
+/* â”€â”€ Apply page: form sections â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .vap-form-body { padding: 0 0 80px; }
 .vap-section { padding: 24px 28px 8px; border-bottom: 1px solid #EAF2FF; }
 .vap-section:last-of-type { border-bottom: none; }
@@ -3437,7 +3438,7 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
   .vad-detail-grid { grid-template-columns: 1fr; }
 }
 
-/* ── Assistant quick-questions panel ───────────────────────────────────────── */
+/* â”€â”€ Assistant quick-questions panel â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .assistant-quick-wrap { border-bottom: 1px solid rgba(0,0,0,.07); background: #F8FAFC; flex-shrink: 0; }
 .assistant-quick-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 7px 14px; background: none; border: none; font: inherit; font-size: .82rem; font-weight: 700; color: #1F4FB5; cursor: pointer; letter-spacing: .01em; }
 .assistant-quick-toggle:hover { background: rgba(31,79,181,.06); }
@@ -3446,8 +3447,511 @@ textarea.vac-field { height: auto; padding: 12px 14px; }
 .assistant-quick-item:hover:not(:disabled) { background: #EAF2FF; border-color: #1F4FB5; color: #1F4FB5; }
 .assistant-quick-item:disabled { opacity: .5; cursor: not-allowed; }
 
-/* ── Voice button states (recording + processing) ──────────────────────────── */
+/* â”€â”€ Voice button states (recording + processing) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .voice-btn-recording { background: #D6453D !important; color: #fff !important; border-color: #D6453D !important; animation: voice-pulse 1s ease-in-out infinite; }
 @keyframes voice-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(214,69,61,.5); } 50% { box-shadow: 0 0 0 7px rgba(214,69,61,0); } }
 .voice-spin { animation: voice-spin-anim .8s linear infinite; }
 @keyframes voice-spin-anim { to { transform: rotate(360deg); } }
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   ATOTI ULO WOREDA â€” HOME PAGE VISUAL REDESIGN
+   Tokens: navy #0B3C6E  blue #10538A  sky #1F7AD0  orange #E8731C
+           orange-text #B8500A  green #3A9B35  green-text #237024
+           honey #F2A81D  red #D63A2F  paper #FFFAF0  ink #10243E
+           muted #53657A  line #EADFC9
+   Typography: headings "Noto Serif Ethiopic" 800, body "Noto Sans Ethiopic"
+   Only visual properties changed â€” no layout, routes, data, keys or ids.
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+
+/* â”€â”€ 0. Google Fonts import â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+
+/* â”€â”€ 1. Root token overrides â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+:root {
+  --au-navy:   #0B3C6E;
+  --au-blue:   #10538A;
+  --au-sky:    #1F7AD0;
+  --au-orange: #E8731C;
+  --au-orange-text: #B8500A;
+  --au-green:  #3A9B35;
+  --au-green-text: #237024;
+  --au-honey:  #F2A81D;
+  --au-red:    #D63A2F;
+  --au-paper:  #FFFAF0;
+  --au-ink:    #10243E;
+  --au-muted:  #53657A;
+  --au-line:   #EADFC9;
+
+  /* remap framework tokens to Atoti Ulo palette */
+  --background: #FFFAF0;
+  --foreground: #10243E;
+  --card: #FFFFFF;
+  --primary: #10538A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #FFF5E0;
+  --secondary-foreground: #0B3C6E;
+  --muted: #FDF6E8;
+  --muted-foreground: #53657A;
+  --accent: #FFF0C8;
+  --border: #EADFC9;
+  --hero: #0B3C6E;
+  --hero-foreground: #FFFFFF;
+  --gold: #F2A81D;
+  --shadow-card: 0 8px 28px rgba(11,60,110,.13);
+}
+
+/* â”€â”€ 2. Base typography â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+body {
+  font-family: 'Noto Sans Ethiopic', 'Manrope', sans-serif !important;
+  background: var(--au-paper) !important;
+  color: var(--au-ink) !important;
+}
+h1, h2, h3 {
+  font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important;
+  font-weight: 800 !important;
+}
+
+/* â”€â”€ 3. Topbar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.topbar {
+  background: var(--au-navy) !important;
+  color: #fff !important;
+}
+.topbar a, .topbar .topbar-contact a { color: #fff !important; }
+.topbar a:hover { color: var(--au-honey) !important; }
+.language-control button { color: #fff !important; }
+.language-control button[aria-pressed=true] { background: var(--au-honey) !important; color: var(--au-navy) !important; font-weight: 800 !important; }
+
+/* â”€â”€ 4. Main header â€” white + 4px gradient underline â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.main-header {
+  background: #fff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  position: relative !important;
+}
+.main-header::after {
+  content: '';
+  position: absolute !important;
+  bottom: 0; left: 0; right: 0;
+  height: 4px !important;
+  background: linear-gradient(90deg, var(--au-blue) 0%, var(--au-green) 33%, var(--au-honey) 66%, var(--au-orange) 100%) !important;
+  pointer-events: none;
+}
+.brand strong {
+  color: var(--au-navy) !important;
+  font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important;
+  font-weight: 800 !important;
+}
+.brand small { color: var(--au-muted) !important; }
+/* Logo circle border = honey */
+.brand-logo {
+  border-color: var(--au-honey) !important;
+  box-shadow: 0 1px 6px rgba(11,60,110,.15) !important;
+}
+.header-official { color: var(--au-muted) !important; }
+.official-dot { background: var(--au-green) !important; }
+
+/* Staff login button */
+.staff-login-btn, a.staff-login-btn {
+  background: var(--au-navy) !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  border: none !important;
+}
+.staff-login-btn:hover, a.staff-login-btn:hover {
+  background: var(--au-blue) !important;
+}
+
+/* â”€â”€ 5. Navigation â€” pills with per-item hexagon colour markers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.navigation {
+  border-top: 1px solid var(--au-line) !important;
+  border-bottom: 1px solid var(--au-line) !important;
+  background: #fff !important;
+}
+/* Nav pill colours via nth-child: home green, dir blue, news orange,
+   docs honey, about navy, contact honey, services green, support red, projects sky */
+.nav-links > a {
+  border-bottom: 3px solid transparent !important;
+  color: var(--au-ink) !important;
+  font-weight: 600 !important;
+  transition: color .18s, border-color .18s !important;
+  padding: 0 4px !important;
+  font-family: 'Noto Sans Ethiopic', sans-serif !important;
+}
+.nav-links > a::before {
+  content: 'â¬¡';
+  font-size: 9px;
+  margin-right: 5px;
+  vertical-align: middle;
+  line-height: 1;
+}
+/* per-item hex dot colours */
+.nav-item-1::before  { color: var(--au-green) !important; }
+.nav-item-2::before  { color: var(--au-blue) !important; }
+.nav-item-3::before  { color: var(--au-orange) !important; }
+.nav-item-4::before  { color: var(--au-honey) !important; }
+.nav-item-5::before  { color: var(--au-navy) !important; }
+.nav-item-6::before  { color: var(--au-honey) !important; }
+.nav-item-7::before  { color: var(--au-green) !important; }
+.nav-item-8::before  { color: var(--au-red) !important; }
+.nav-item-9::before  { color: var(--au-sky) !important; }
+
+.nav-links > a:hover { color: var(--au-blue) !important; border-bottom-color: var(--au-blue) !important; }
+.nav-links .nav-active { color: var(--au-blue) !important; border-bottom-color: var(--au-blue) !important; }
+.staff-link { color: var(--au-muted) !important; }
+
+/* â”€â”€ 6. Urgent notice banner â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.urgent-notice {
+  background: #FFF5D6 !important;
+  color: var(--au-navy) !important;
+  border-bottom: 1px solid rgba(242,168,29,.4) !important;
+}
+.urgent-notice svg { color: var(--au-orange) !important; }
+.urgent-notice a { color: var(--au-blue) !important; }
+
+/* â”€â”€ 7. Hero-light section â€” paper background + honeycomb hex pattern â”€â”€â”€â”€â”€â”€ */
+section.hero-light, .hero-light {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='60'%3E%3Cpolygon points='26,2 50,16 50,44 26,58 2,44 2,16' fill='none' stroke='%23E8731C' stroke-width='0.6' stroke-opacity='0.11'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 70% 60% at 85% 20%, rgba(242,168,29,.13), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 5% 85%, rgba(16,83,138,.10), transparent 70%),
+    #FFFAF0 !important;
+  color: var(--au-ink) !important;
+  padding: 56px 0 72px !important;
+  min-height: unset !important;
+}
+
+/* eyebrow â€” honey dot + orange text */
+.hero-light-eyebrow {
+  color: var(--au-orange-text) !important;
+  font-family: 'Noto Sans Ethiopic', sans-serif !important;
+  font-weight: 700 !important;
+}
+.hero-light-eyebrow-dot { background: var(--au-honey) !important; }
+
+/* H1 â€” navy base, accent words in dark-orange */
+.hero-light-h1 {
+  color: var(--au-navy) !important;
+  font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important;
+  font-weight: 800 !important;
+}
+.hero-light-accent { color: var(--au-orange-text) !important; }
+
+.hero-light-sub {
+  color: var(--au-muted) !important;
+  font-family: 'Noto Sans Ethiopic', sans-serif !important;
+}
+
+/* CTA buttons */
+.hbtn {
+  border-color: var(--au-blue) !important;
+  font-family: 'Noto Sans Ethiopic', sans-serif !important;
+}
+.hbtn-primary { background: var(--au-blue) !important; color: #fff !important; }
+.hbtn-primary:hover { background: var(--au-navy) !important; color: #fff !important; }
+.hbtn-outline { background: transparent !important; color: var(--au-blue) !important; border-color: var(--au-blue) !important; }
+.hbtn-outline:hover { background: var(--au-blue) !important; color: #fff !important; }
+
+.hero-light-location { color: var(--au-muted) !important; }
+.hero-light-location svg { color: var(--au-green) !important; }
+
+/* â”€â”€ 8. Orb â€” white circle, 3-dot rotating ring â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.orb {
+  position: relative !important;
+  width: min(100%, 400px) !important;
+  aspect-ratio: 1 !important;
+}
+/* White circle base behind logo */
+.orb::before {
+  content: '';
+  position: absolute !important;
+  inset: 6% !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  box-shadow: 0 20px 60px rgba(11,60,110,.18) !important;
+}
+.orb-logo {
+  position: absolute !important;
+  inset: 6% !important;
+  width: 88% !important; height: 88% !important;
+  object-fit: contain !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+/* Rotating dotted ring */
+.ring {
+  position: absolute !important;
+  inset: 0 !important;
+  border-radius: 50% !important;
+  border: 2.5px dashed rgba(11,60,110,.22) !important;
+  background: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ring { animation: au-orb-spin 20s linear infinite !important; }
+  @keyframes au-orb-spin { to { transform: rotate(360deg); } }
+}
+/* Three dots: honey at top, green at bottom-left, orange at bottom-right */
+.ring::before,
+.ring::after {
+  content: '' !important;
+  position: absolute !important;
+  width: 14px !important; height: 14px !important;
+  border-radius: 50% !important;
+}
+.ring::before {
+  background: var(--au-honey) !important;
+  top: -7px; left: calc(50% - 7px) !important;
+  box-shadow: 0 0 0 4px rgba(242,168,29,.25) !important;
+}
+.ring::after {
+  background: var(--au-green) !important;
+  bottom: -7px; right: calc(50% - 7px) !important;
+  box-shadow: 0 0 0 4px rgba(58,155,53,.25) !important;
+}
+/* Orange dot via ring-dot span */
+.ring-dot {
+  position: absolute !important;
+  right: -7px !important; top: calc(50% - 7px) !important;
+  width: 14px !important; height: 14px !important;
+  border-radius: 50% !important;
+  background: var(--au-orange) !important;
+  box-shadow: 0 0 0 4px rgba(232,115,28,.25) !important;
+  z-index: 2 !important;
+}
+
+/* â”€â”€ 9. Heritage ribbon â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.heritage-ribbon {
+  height: 5px !important;
+  background: linear-gradient(90deg, var(--au-navy) 0%, var(--au-blue) 25%, var(--au-green) 50%, var(--au-honey) 75%, var(--au-orange) 100%) !important;
+}
+
+/* â”€â”€ 10. Impact strip â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.impact-strip {
+  background: linear-gradient(135deg, var(--au-navy), var(--au-blue)) !important;
+  color: #fff !important;
+  border-bottom: 3px solid var(--au-honey) !important;
+}
+.impact-stat strong { color: var(--au-honey) !important; }
+.impact-stat span { color: rgba(255,255,255,.85) !important; }
+
+/* â”€â”€ 11. Stats band â€” navy gradient, honey numbers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.stats-section {
+  background: linear-gradient(135deg, var(--au-navy) 0%, var(--au-blue) 100%) !important;
+  border-bottom: 0 !important;
+}
+.stat { border-right-color: rgba(255,255,255,.12) !important; }
+.stat strong {
+  color: var(--au-honey) !important;
+  font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important;
+  font-size: 36px !important;
+}
+.stat span { color: rgba(255,255,255,.8) !important; }
+
+/* â”€â”€ 12. Section eyebrows and headings â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.eyebrow { color: var(--au-orange-text) !important; }
+.section-heading h2 {
+  color: var(--au-navy) !important;
+  font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important;
+}
+.section-heading p { color: var(--au-muted) !important; }
+
+/* â”€â”€ 13. News cards â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.news-card {
+  background: #fff !important;
+  border-color: var(--au-line) !important;
+}
+.news-card:hover {
+  box-shadow: 0 8px 28px rgba(11,60,110,.13) !important;
+  border-color: var(--au-sky) !important;
+}
+.news-card h3 { color: var(--au-navy) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.news-card p { color: var(--au-muted) !important; }
+.category { background: var(--au-blue) !important; }
+.category-event { background: var(--au-navy) !important; }
+.category-innovation { background: var(--au-orange) !important; }
+.news-meta { color: var(--au-muted) !important; }
+
+/* â”€â”€ 14. Directorate (team) cards â€” colored per position â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.services-section { background: var(--au-paper) !important; border-top-color: var(--au-line) !important; border-bottom-color: var(--au-line) !important; }
+.team-card {
+  background: #fff !important;
+  border-color: var(--au-line) !important;
+  border-radius: 10px !important;
+  position: relative !important;
+  overflow: hidden !important;
+  padding-bottom: 10px !important;
+}
+/* 6px coloured bottom bar + faint big number per card position */
+.team-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 6px !important;
+  border-radius: 0 0 10px 10px !important;
+}
+.team-card:nth-child(1)::after { background: var(--au-blue) !important; }
+.team-card:nth-child(2)::after { background: var(--au-green) !important; }
+.team-card:nth-child(3)::after { background: var(--au-orange) !important; }
+.team-card:nth-child(4)::after { background: var(--au-honey) !important; }
+.team-card:nth-child(5)::after { background: var(--au-red) !important; }
+/* Faint watermark number */
+.team-number {
+  font-size: 56px !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  color: rgba(11,60,110,.06) !important;
+  top: auto !important; bottom: 10px !important; right: 14px !important;
+}
+.team-card h3 { color: var(--au-navy) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.team-card p  { color: var(--au-muted) !important; }
+
+/* Service icon hexagon shape (clip) + per-card colour */
+.service-icon {
+  clip-path: polygon(50% 0%,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%) !important;
+  border-radius: 0 !important;
+  width: 48px !important; height: 48px !important;
+}
+.team-card:nth-child(1) .service-icon { background: var(--au-blue) !important;   color: #fff !important; }
+.team-card:nth-child(2) .service-icon { background: var(--au-green) !important;  color: #fff !important; }
+.team-card:nth-child(3) .service-icon { background: var(--au-orange) !important; color: #fff !important; }
+.team-card:nth-child(4) .service-icon { background: var(--au-honey) !important;  color: var(--au-navy) !important; }
+.team-card:nth-child(5) .service-icon { background: var(--au-red) !important;    color: #fff !important; }
+/* Override old service-N utility classes */
+.service-1,.service-2,.service-3 { background: unset !important; color: unset !important; }
+
+.team-card:hover {
+  box-shadow: 0 8px 24px rgba(11,60,110,.14) !important;
+  border-color: var(--au-sky) !important;
+  transform: translateY(-3px) !important;
+}
+.team-card button { color: var(--au-blue) !important; }
+
+/* â”€â”€ 15. Leadership / Director card â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.leadership-section { background: var(--au-paper) !important; }
+.leadership-card {
+  background: linear-gradient(135deg, var(--au-navy) 0%, var(--au-blue) 100%) !important;
+  color: #fff !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+/* Portrait column accent */
+.leadership-portrait-col {
+  background: linear-gradient(180deg, rgba(255,255,255,.07) 0%, transparent 100%) !important;
+}
+.leadership-portrait-frame {
+  border: 4px solid transparent !important;
+  background: linear-gradient(#fff, #fff) padding-box,
+              linear-gradient(160deg, var(--au-honey), var(--au-orange)) border-box !important;
+  border-radius: 50% 50% 50% 50% / 50% 50% 50% 50% !important;
+  overflow: hidden !important;
+}
+/* arch effect â€” make bottom flat */
+.leadership-portrait-frame {
+  clip-path: ellipse(50% 55% at 50% 45%) !important;
+}
+.leadership-portrait-img {
+  width: 100% !important; height: 100% !important;
+  object-fit: cover !important;
+}
+.leadership-name-badge strong { color: var(--au-honey) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.leadership-name-badge span   { color: rgba(255,255,255,.85) !important; }
+.leadership-dept              { color: rgba(255,255,255,.65) !important; }
+.leadership-eyebrow           { color: var(--au-honey) !important; }
+.leadership-eyebrow-line      { background: var(--au-honey) !important; }
+.leadership-quote-mark        { color: var(--au-honey) !important; opacity: .4 !important; }
+.leadership-body              { color: rgba(255,255,255,.9) !important; font-family: 'Noto Sans Ethiopic', sans-serif !important; line-height: 2 !important; }
+.leadership-signature-line    { background: rgba(255,255,255,.25) !important; }
+.leadership-signature strong  { color: var(--au-honey) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.leadership-signature span    { color: rgba(255,255,255,.65) !important; }
+
+/* â”€â”€ 16. Tracker section â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.tracker-section {
+  background: linear-gradient(135deg, var(--au-navy) 0%, #0d4a8a 100%) !important;
+  color: #fff !important;
+}
+.tracker-inner h2 { color: #fff !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.tracker-inner p  { color: rgba(255,255,255,.8) !important; }
+.tracker-form input {
+  background: rgba(255,255,255,.10) !important;
+  border-color: rgba(255,255,255,.22) !important;
+  color: #fff !important;
+}
+.tracker-form input:focus { border-color: var(--au-honey) !important; box-shadow: 0 0 0 2px rgba(242,168,29,.35) !important; }
+/* Search/submit button = honey */
+.tracker-form button, .tracker-form [type=submit] {
+  background: var(--au-honey) !important;
+  color: var(--au-navy) !important;
+  border: none !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+}
+.tracker-form button:hover, .tracker-form [type=submit]:hover {
+  background: #d9920a !important;
+}
+.tracker-result { background: rgba(255,255,255,.08) !important; border-color: rgba(255,255,255,.18) !important; }
+.tracker-result strong { color: var(--au-honey) !important; }
+
+/* â”€â”€ 17. Initiatives section â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.svc-spotlight-card {
+  border-color: var(--au-blue) !important;
+  background: linear-gradient(145deg, #EEF5FF, #fff) !important;
+}
+.svc-spotlight-card .eyebrow { color: var(--au-orange-text) !important; }
+.svc-spotlight-card h2 { color: var(--au-navy) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.svc-spotlight-card p { color: var(--au-muted) !important; }
+
+/* â”€â”€ 18. Home news section heading area â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.home-news-heading-section .eyebrow { color: var(--au-orange-text) !important; }
+.home-news-heading-section h2 { color: var(--au-navy) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; }
+.home-news-heading-section h2::after { background: var(--au-honey) !important; }
+
+/* â”€â”€ 19. Footer â€” navy, honey headings â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.site-footer { background: var(--au-navy) !important; color: #fff !important; }
+.footer-grid h3 { color: var(--au-honey) !important; font-family: 'Noto Serif Ethiopic', 'Manrope', sans-serif !important; font-size: 13px !important; }
+.footer-grid p, .footer-grid > div > a:not(.brand) { color: rgba(255,255,255,.70) !important; }
+.footer-grid > div > a:not(.brand):hover { color: var(--au-honey) !important; }
+.footer-social a { color: rgba(255,255,255,.65) !important; }
+.footer-social a:hover { color: var(--au-honey) !important; }
+.footer-tag { color: var(--au-honey) !important; }
+.footer-bottom { border-top-color: rgba(255,255,255,.12) !important; opacity: .7 !important; }
+.brand-footer strong { color: #fff !important; }
+
+/* Logo border in footer = honey */
+.brand-logo-footer { border-color: var(--au-honey) !important; }
+
+/* â”€â”€ 20. Focus styles â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+:focus-visible { outline: 3px solid var(--au-honey) !important; outline-offset: 3px !important; }
+
+/* â”€â”€ 21. Dark mode â€” keep readable â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f1c2e;
+    --foreground: #e8dfc8;
+    --card: #162032;
+    --border: #2a3a4e;
+    --muted: #1a2a3e;
+    --muted-foreground: #8fa3bb;
+    --au-paper: #0f1c2e;
+  }
+  section.hero-light, .hero-light {
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='60'%3E%3Cpolygon points='26,2 50,16 50,44 26,58 2,44 2,16' fill='none' stroke='%23E8731C' stroke-width='0.6' stroke-opacity='0.08'/%3E%3C/svg%3E"),
+      #0f1c2e !important;
+  }
+  .hero-light-h1 { color: #c8d8f0 !important; }
+  .hero-light-sub { color: #8fa3bb !important; }
+  .hero-light-accent { color: var(--au-honey) !important; }
+  .main-header { background: #121f30 !important; }
+  .navigation { background: #121f30 !important; }
+  .news-card, .team-card { background: #162032 !important; border-color: #2a3a4e !important; }
+  .svc-spotlight-card { background: #162032 !important; border-color: #2a4a7e !important; }
+  .news-card h3, .team-card h3 { color: #c8d8f0 !important; }
+  .section-heading h2 { color: #c8d8f0 !important; }
+}
+
+/* â”€â”€ 22. Reduced motion safety â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@media (prefers-reduced-motion: reduce) {
+  .ring { animation: none !important; }
+}
+
