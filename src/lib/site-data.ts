@@ -18,17 +18,17 @@ export const ui = {
  edit: text('አርትዕ', 'Edit', 'Fooyyessi'),
  delete: text('ሰርዝ', 'Delete', 'Haqi'),
  close: text('ዝጋ', 'Close', 'Cufi'),
- district: text('ዌራ ወረዳ', 'Wera District', 'Wera'),
+ district: text('አቶቲ ኡሎ ወረዳ', 'Atoti Ulo Woreda', 'Atoti Ulo'),
  location: text('ሀላባ ዞን፣ ማዕከላዊ ኢትዮጵያ ክልል', 'Halaba Zone, Central Ethiopia Region', 'Halaba Zoona, Giddugaleessa Itoophiyaa'),
  motto: text('ሳይንስ። ግንኙነት። እድገት።', 'Science. Connection. Progress.', 'Saayinsi'),
  officeMessage: text('የጽ/ቤቱ ኃላፊ መልዕክት', 'Message from the Head of Office', 'Ergaa Waajjira'),
- headPhoto: text('ኢ/ር ኑረዲን ሺፋ መሐመድ፣ የጽ/ቤቱ ኃላፊ', 'Engineer Nuradini Shifa Mahamedi, Head of Office', 'Waajjira Hogganaa'),
+ headPhoto: text('አብዱልቃድር ሼህ አህመድ ሰይድ፣ የጽ/ቤቱ ኃላፊ', 'Abdulkadir Sheik Ahmed Seyid, Head of Office', 'Hogganaa Waajjirichaa'),
  authorPhoto: text('ጋዜጠኛ መሐመድ ሞክሼ ከመጽሐፍቱ ጋር', 'Journalist Mohammed Mokshe with his books', 'Mohammed Mokshe'),
  launchPhoto: text('ባለስልጣናትና ደራሲው በሀላቢሳ መጽሐፍት ምረቃ ላይ', 'Officials and the author at the Halabisa book launch', 'Kitaabota Eebba'),
  pepperPhoto: text('የሀላባ የበርበሬ ገበያ', 'Halaba red pepper market', 'Halaba'),
  hatsPhoto: text('ባህላዊ የሀላባ ቆሜ ባርኔጣዎች', 'Traditional handwoven Halaba Kome hats', 'Kome'),
  pageSize: text('1 ገጽ', '1 page', 'Fuula 1'),
- staff: text('ዌራ / ሰራተኞች', 'WERA / STAFF', 'Wera'),
+ staff: text('አቶቴ ኡሎ / ሰራተኞች', 'ATOTE ULO / STAFF', 'Atote Ulo'),
 };
 export const documentTypes: Record<string, LocalText> = {
  Policy: text('መመሪያ', 'Policy', 'Qajeelfama'),
@@ -60,7 +60,7 @@ export const nav = [
  {path:'/projects' as const,label:text('ፕሮጀክቶች እና ዕቅዶች','Projects & Plans','Hojii & Karoora')},
 ] as const;
 export const copy = {
- name:text('በሀላባ ዞን የዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት','Halaba Zone, Wera Woreda Innovation & Technology Office','Halaba Zone, Wera Woreda Innovation & Technology Office'),
+ name:text('በሀላባ ዞን የአቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት','Halaba Zone, Atoti Ulo Woreda Innovation & Technology Office','Halaba Zone, Atoti Ulo Woreda Innovation & Technology Office'),
  region:text('ማዕከላዊ ኢትዮጵያ ክልል · ሀላባ ዞን','Central Ethiopia Region · Halaba Zone','Giddugaleessa Itoophiyaa · Halaba Zoona'),
  admin:text('የአስተዳደር መግቢያ','Staff Login','Hojjataa Seeni'),
  read:text('ተጨማሪ ያንብቡ','Read more','Dabalata Dubbisi'),

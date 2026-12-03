@@ -10,7 +10,7 @@ import { copy, images, pageHead, text, ui, nav } from '@/lib/site-data';
 
 export const Route = createFileRoute('/')({
   head: () => {
-    const head = pageHead('Wera District Innovation & Technology Office', 'Official public digital services, news and cultural heritage of Wera District in Halaba Zone, Central Ethiopia.');
+    const head = pageHead('Atoti Ulo Woreda Innovation & Technology Office', 'Official public digital services, news and cultural heritage of Atoti Ulo Woreda in Halaba Zone, Central Ethiopia.');
     return { ...head, meta: [...head.meta, { property: 'og:image', content: images.pepper }, { name: 'twitter:image', content: images.pepper }] };
   },
   component: Home,
@@ -33,11 +33,11 @@ function Home() {
               {t(text('ሳይንስ እና ቴክኖሎጂ ለህዝባችን ልማት', 'SCIENCE & TECHNOLOGY FOR OUR COMMUNITY', 'Saayinsi & Teknolojii Uummataaf'))}
             </div>
             <h1 className="hero-light-h1">
-              {t(text('የዌራ ወረዳ', 'Wera Woreda', 'Wera Woreda'))}{' '}
+              {t(text('የአቶቲ ኡሎ ወረዳ', 'Atoti Ulo Woreda', 'Atoti Ulo Woreda'))}{' '}
               <span className="hero-light-accent">{t(text('ኢኖቬሽንና ቴክኖሎጂ', 'Innovation & Technology', 'Innovation & Technology'))}</span>{' '}
               {t(text('ጽ/ቤት', 'Office', 'Waajjira'))}
             </h1>
-            <p className="hero-light-sub">{t(text('በቴክኖሎጂ የተገናኘ፣ በእውቀት የበለጸገ ማህበረሰብ እንገነባለን። በስኩል-ኔት፣ በወረዳ-ኔት እና በገጠር መረጃ ማዕከላት ዲጂታል ለውጥን እውን እናደርጋለን።', 'Rooted in our heritage. Connected to our future. Advancing digital transformation through School-Net, Wereda-Net and rural information centers.', 'Aadaa keenya eegnee, boru waliin walitti hidhamna. School-Net, Wereda-Net fi giddugala odeeffannoo baadiyyaan misooma dijitaalaa guddifna.'))}</p>
+            <p className="hero-light-sub">{t(text('በቴክኖሎጂ የተገናኘ፣ በእውቀት የበለጸገ ማህበረሰብ እንገነባለን። በስኩል-ኔት፣ በወረዳ-ኔት እና በገጠር መረጃ ማዕከላት ዲጂታል ለውጥን እውን እናደርጋለን።', 'Rooted in our heritage. Connected to our future. Advancing digital transformation through School-Net, Woreda-Net and rural information centers.', 'Aadaa keenya eegnee, boru waliin walitti hidhamna. School-Net, Woreda-Net fi giddugala odeeffannoo baadiyyaan misooma dijitaalaa guddifna.'))}</p>
             <div className="hero-light-actions">
               <Link to="/support" className="hbtn hbtn-primary">{t(text('የአገልግሎት ጥያቄ', 'Request IT support', 'IT Deeggarsa Gaafadhu'))}</Link>
               <Link to="/news" className="hbtn hbtn-outline">{t(text('ወቅታዊ ዜናዎች', 'Latest news', 'Oduu Haaraa'))}</Link>
@@ -88,7 +88,7 @@ function Home() {
             <div>
               <span className="eyebrow">{t(text('ከጽ/ቤታችን', 'FROM OUR OFFICE', 'Waajjira Ninke Irraa'))}</span>
               <h2>{t(copy.latest)}</h2>
-              <p>{t(text('የቴክኖሎጂ ልማት፣ የማህበረሰብ እንቅስቃሴ እና ወቅታዊ መረጃዎች።', 'Technology, community and the latest from Wera.', 'Teknolojii, uummata fi oduu Wera.'))}</p>
+              <p>{t(text('የቴክኖሎጂ ልማት፣ የማህበረሰብ እንቅስቃሴ እና ወቅታዊ መረጃዎች።', 'Technology, community and the latest from Atoti Ulo.', 'Teknolojii, uummata fi oduu Atoti Ulo.'))}</p>
             </div>
             <Button asChild variant="link"><Link to="/news">{t(copy.allNews)}<ArrowRight /></Link></Button>
           </div>
@@ -136,9 +136,9 @@ function Home() {
                 />
               </div>
               <div className="leadership-name-badge">
-                <strong>{t(text('ኢ/ር ኑረዲን ሺፋ መሐመድ', 'Eng. Nuradini Shifa Mahamedi', 'Eng. Nuradini Shifa Mahamedi'))}</strong>
+                <strong>{t(text('አብዱልቃድር ሼህ አህመድ ሰይድ', 'Abdulkadir Sheik Ahmed Seyid', 'Abdulkadir Sheik Ahmed Seyid'))}</strong>
                 <span>{t(text('የጽ/ቤቱ ኃላፊ', 'Head of Office', 'Hogganaa Waajjirichaa'))}</span>
-                <span className="leadership-dept">{t(text('ዌራ ወረዳ · ሀላባ ዞን', 'Wera Woreda · Halaba Zone', 'Wera Woreda · Halaba Zoona'))}</span>
+                <span className="leadership-dept">{t(text('አቶቲ ኡሎ ወረዳ · ሀላባ ዞን', 'Atoti Ulo Woreda · Halaba Zone', 'Atoti Ulo Woreda · Halaba Zoona'))}</span>
               </div>
             </div>
 
@@ -155,16 +155,16 @@ function Home() {
 
               <p className="leadership-body">
                 {t(text(
-                  'ወደ ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ይፋዊ ድረ-ገጽ እንኳን ደህና መጡ። ጽ/ቤታችን ዜጎቻችን ቴክኖሎጂን ተደራሽ አድርጎ ማህበራዊ፣ ኢኮኖሚያዊ እና ትምህርታዊ ልማታቸውን ለማሻሻል ጠንካራ ቁርጠኝነት አለው። ሳይንስና ኢንፎርሜሽን ቴክኖሎጂ ለዜጎቻችን ተደራሽ እንዲሆን ምርጥ አገልግሎቶችን ለማቅረብ ቀን ከሌሊት እንሰራለን። በጋራ ዲጂታሉን ወደፊት እናሸጋግር።',
-                  'Welcome to the official website of Wera Woreda Innovation & Technology Office. Our office is firmly committed to making technology accessible to all citizens and improving their social, economic and educational development. We work day and night to deliver the best services so that Innovation & Technology reach every resident. Together, let us advance into a digital future.',
-                  'Baga marsariitii waajjira Wera Woreda Science & IT dhuftan. Waajjirri keenya lammiileen hundumtuu teknolojii akka argatan cimsinee hojjenna. Waliin boru dijitaalaa geenyu.'
+                  'ወደ አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ይፋዊ ድረ-ገጽ እንኳን ደህና መጡ። ጽ/ቤታችን ዜጎቻችን ቴክኖሎጂን ተደራሽ አድርጎ ማህበራዊ፣ ኢኮኖሚያዊ እና ትምህርታዊ ልማታቸውን ለማሻሻል ጠንካራ ቁርጠኝነት አለው። ሳይንስና ኢንፎርሜሽን ቴክኖሎጂ ለዜጎቻችን ተደራሽ እንዲሆን ምርጥ አገልግሎቶችን ለማቅረብ ቀን ከሌሊት እንሰራለን። በጋራ ዲጂታሉን ወደፊት እናሸጋግር።',
+                  'Welcome to the official website of Atoti Ulo Woreda Innovation & Technology Office. Our office is firmly committed to making technology accessible to all citizens and improving their social, economic and educational development. We work day and night to deliver the best services so that Innovation & Technology reach every resident. Together, let us advance into a digital future.',
+                  'Baga marsariitii waajjira Atoti Ulo Woreda Science & IT dhuftan. Waajjirri keenya lammiileen hundumtuu teknolojii akka argatan cimsinee hojjenna. Waliin boru dijitaalaa geenyu.'
                 ))}
               </p>
 
               <div className="leadership-signature">
                 <div className="leadership-signature-line" />
-                <strong>{t(text('ኢ/ር ኑረዲን ሺፋ መሐመድ', 'Eng. Nuradini Shifa Mahamedi', 'Eng. Nuradini Shifa Mahamedi'))}</strong>
-                <span>{t(text('የጽ/ቤቱ ኃላፊ — ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት', 'Head of Office — Wera Woreda Innovation & Technology Office', 'Hogganaa Waajjirichaa'))}</span>
+                <strong>{t(text('አብዱልቃድር ሼህ አህመድ ሰይድ', 'Abdulkadir Sheik Ahmed Seyid', 'Abdulkadir Sheik Ahmed Seyid'))}</strong>
+                <span>{t(text('የጽ/ቤቱ ኃላፊ — አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት', 'Head of Office — Atoti Ulo Woreda Innovation & Technology Office', 'Hogganaa Waajjirichaa'))}</span>
               </div>
             </div>
           </div>
@@ -185,12 +185,12 @@ function Home() {
             <article className="svc-spotlight-card">
               <span className="eyebrow">{t(text('አዲስ ተነሳሽነት', 'NEW INITIATIVE', 'Tattaaffii Haaraa'))}</span>
               <h2>{t(text('ዲጂታል ቀበሌ', 'Digital Kebele', 'Digital Kebele'))}</h2>
-              <p>{t(text('ሁሉንም ቀበሌ ጽ/ቤቶች ዲጂታል፣ ተገናኝ፣ ወረቀት-አልባ አገልግሎት ለመስጠት ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ትልቅ ዕቅድ አለው።', 'The office is rolling out full digital connectivity and paperless service to every kebele office in Wera Woreda.', 'Waajjirri hunda kebele keessatti tajaajila dijitaalaa fi paperless baasuuf karoora guddaa qaba.'))}</p>
+              <p>{t(text('ሁሉንም ቀበሌ ጽ/ቤቶች ዲጂታል፣ ተገናኝ፣ ወረቀት-አልባ አገልግሎት ለመስጠት አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ትልቅ ዕቅድ አለው።', 'The office is rolling out full digital connectivity and paperless service to every kebele office in Atoti Ulo Woreda.', 'Waajjirri hunda kebele keessatti tajaajila dijitaalaa fi paperless baasuuf karoora guddaa qaba.'))}</p>
             </article>
             <article className="svc-spotlight-card">
               <span className="eyebrow">{t(text('አዲስ ተነሳሽነት', 'NEW INITIATIVE', 'Tattaaffii Haaraa'))}</span>
               <h2>{t(text('የወጣቶች ኢኖቬሽን ላብ', 'Youth Innovation Lab', 'Lab Kalaqa Dargaggootaa'))}</h2>
-              <p>{t(text("ወጣቶች ሃሳባቸውን ወደ ቴክኖሎጂ ምርት ለመቀየር የሚያስፈልጋቸውን ቦታ፣ ምክርና ትስስር ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ያቀርባል።", 'The office provides young innovators with space, mentorship and market linkage to turn ideas into digital products.', "Waajjirri dargaggoo kalaqaa bakka, gorsa fi waldhibdee gabaa kennuuf qophaa'e."))}</p>
+              <p>{t(text("ወጣቶች ሃሳባቸውን ወደ ቴክኖሎጂ ምርት ለመቀየር የሚያስፈልጋቸውን ቦታ፣ ምክርና ትስስር አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ያቀርባል።", 'The office provides young innovators with space, mentorship and market linkage to turn ideas into digital products.', "Waajjirri dargaggoo kalaqaa bakka, gorsa fi waldhibdee gabaa kennuuf qophaa'e."))}</p>
             </article>
           </div>
         </div>
