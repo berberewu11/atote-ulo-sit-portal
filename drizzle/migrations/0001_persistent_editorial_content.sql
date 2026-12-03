@@ -1,0 +1,18 @@
+CREATE TABLE public.news_articles (id text PRIMARY KEY, title jsonb NOT NULL, body jsonb NOT NULL, category text NOT NULL DEFAULT 'news' CHECK (category IN ('news','event','innovation')), date text NOT NULL, image text NOT NULL, views integer NOT NULL DEFAULT 0, source text, sample boolean NOT NULL DEFAULT false, published boolean NOT NULL DEFAULT true, created_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT ON public.news_articles TO anon;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.news_articles TO authenticated;
+GRANT ALL ON public.news_articles TO service_role;
+ALTER TABLE public.news_articles ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Published news" ON public.news_articles FOR SELECT TO anon, authenticated USING (published);
+CREATE POLICY "Admins manage news" ON public.news_articles FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'));
+CREATE TABLE public.documents (id text PRIMARY KEY, title jsonb NOT NULL, type text NOT NULL DEFAULT 'Guide', date text NOT NULL, size text NOT NULL DEFAULT '', file_path text NOT NULL, sample boolean NOT NULL DEFAULT false, published boolean NOT NULL DEFAULT true, created_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT ON public.documents TO anon;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.documents TO authenticated;
+GRANT ALL ON public.documents TO service_role;
+ALTER TABLE public.documents ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Published documents" ON public.documents FOR SELECT TO anon, authenticated USING (published);
+CREATE POLICY "Admins manage documents" ON public.documents FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Public website files" ON storage.objects FOR SELECT TO anon, authenticated USING (bucket_id='website-files');
+CREATE POLICY "Admins upload website files" ON storage.objects FOR INSERT TO authenticated WITH CHECK (bucket_id='website-files' AND public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins update website files" ON storage.objects FOR UPDATE TO authenticated USING (bucket_id='website-files' AND public.has_role(auth.uid(), 'admin')) WITH CHECK (bucket_id='website-files' AND public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins delete website files" ON storage.objects FOR DELETE TO authenticated USING (bucket_id='website-files' AND public.has_role(auth.uid(), 'admin'));

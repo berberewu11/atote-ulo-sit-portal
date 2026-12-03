@@ -1,0 +1,14 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {"idx":0,"version":"7","when":1794739771393,"tag":"0000_training_and_assistant_settings","breakpoints":true},
+    {"idx":1,"version":"7","when":1794743193444,"tag":"0001_persistent_editorial_content","breakpoints":true},
+    {"idx":2,"version":"7","when":1794753324723,"tag":"0002_restrict_website_file_reads","breakpoints":true},
+    {"idx":3,"version":"7","when":1794800000000,"tag":"0003_assign_first_admin_fn","breakpoints":true},
+    {"idx":4,"version":"7","when":1794810000000,"tag":"0004_specification_requests","breakpoints":true},
+    {"idx":5,"version":"7","when":1794820000000,"tag":"0005_assistant_settings_plain","breakpoints":true},
+    {"idx":6,"version":"7","when":1794830000000,"tag":"0006_video_news","breakpoints":true},
+    {"idx":7,"version":"7","when":1794840000000,"tag":"0007_public_feedback","breakpoints":true}
+  ]
+}
