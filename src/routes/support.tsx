@@ -9,7 +9,7 @@ import { serviceTypes, requestSchema, electronicsTypes, specRequestSchema } from
 import { supabase } from '@/integrations/supabase/client';
 
 export const Route = createFileRoute('/support')({
-  head: () => pageHead('Online IT Support & Service Request', 'Submit computer maintenance, network, software, digital training, or ICT purchase specification requests to Wera Woreda Innovation & Technology Office.'),
+  head: () => pageHead('Online IT Support & Service Request', 'Submit computer maintenance, network, software, digital training, or ICT purchase specification requests to Atoti Ulo Woreda Innovation & Technology Office.'),
   component: Support,
 });
 
@@ -27,7 +27,7 @@ function Support() {
     if (!parsed.success) { toast.error(t(text('እባክዎ ትክክለኛ ስልክ እና የተሟላ መግለጫ ያስገቡ።', 'Check your phone number and enter an issue description of at least 10 characters.', 'Bilbila fi ibsa guutuu galchi.'))); return; }
     setPending(true);
     try {
-      const ref = `WERA-${new Date().getUTCFullYear()}-${crypto.randomUUID().replace(/-/g,'').slice(0,12).toUpperCase()}`;
+      const ref = `ATOTE-${new Date().getUTCFullYear()}-${crypto.randomUUID().replace(/-/g,'').slice(0,12).toUpperCase()}`;
       const { error } = await (supabase as any).from('service_requests').insert({ ...parsed.data, reference: ref, status: 'pending' });
       if (error) { console.error('[service_requests insert]', error); throw new Error(error.message); }
       setReference(ref);
@@ -62,7 +62,7 @@ function Support() {
         <div className="sp-container">
           <div className="sp-hero-label"><span className="sp-hero-label-line" aria-hidden="true"/>{t(text('አገልግሎት ለሁሉም', 'SUPPORT FOR OUR COMMUNITY', 'Uummataaf Deeggarsa'))}</div>
           <h1 className="sp-hero-h1">{t(text('የኦንላይን አገልግሎት መጠየቂያ', 'Online IT Support & Service Request', 'Gaaffii Tajaajila IT'))}</h1>
-          <p className="sp-hero-sub">{t(text('ለትምህርት ቤቶች፣ ለመንግስት ተቋማት እና ለዌራ ወረዳ ነዋሪዎች።', 'For schools, government offices and residents of Wera District.', 'Mana barumsaa, waajjira mootummaa fi jiraattota Weraaf.'))}</p>
+          <p className="sp-hero-sub">{t(text('ለትምህርት ቤቶች፣ ለመንግስት ተቋማት እና ለአቶቲ ኡሎ ወረዳ ነዋሪዎች።', 'For schools, government offices and residents of Atoti Ulo Woreda.', 'Mana barumsaa, waajjira mootummaa fi jiraattota Atoti Ulo Woredaaf.'))}</p>
         </div>
       </section>
       <div className="sp-accent-bar" aria-hidden="true"/>

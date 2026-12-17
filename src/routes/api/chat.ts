@@ -78,8 +78,8 @@ const LOCAL_QA: Array<{
   },
   {
     triggers: ["አድራሻ", "address", "ስልክ ቁጥር", "phone number", "የስራ ሰዓ", "working hour", "location", "ሰዓት"],
-    am: "ጽ/ቤቱ የሚገኘው በሀላባ ዞን ዌራ ወረዳ ሲሆን፣ የስራ ሰዓቱ ከሰኞ እስከ አርብ ከጠዋቱ 2:30 እስከ 11:30 ነው። በስልክ +251 926 485 325 ወይም በኢሜይል wwsnit@gmail.com ማግኘት ይችላሉ።",
-    en: "The office is located in Wera Woreda, Halaba Zone. Working hours are Monday–Friday, 8:30 AM – 5:30 PM. Call +251 926 485 325 or email wwsnit@gmail.com.",
+    am: "ጽ/ቤቱ የሚገኘው በሀላባ ዞን አቶቲ ኡሎ ወረዳ ሲሆን፣ የስራ ሰዓቱ ከሰኞ እስከ አርብ ከጠዋቱ 2:30 እስከ 11:30 ነው። በስልክ +251 927 904 461 ወይም በኢሜይል atotiiulloscitech@gmail.com ማግኘት ይችላሉ።",
+    en: "The office is located in Wera Woreda, Halaba Zone. Working hours are Monday–Friday, 8:30 AM – 5:30 PM. Call +251 927 904 461 or email atotiiulloscitech@gmail.com.",
   },
   {
     triggers: ["ዜና", "ቪዲዮ", "news", "video", "ወቅታዊ", "latest", "update", "እንቅስቃሴ"],
@@ -279,7 +279,7 @@ function streamReply(replyText: string): Response {
 // ─── Full system prompt with all 8 Q&As + 9 services baked in ────────────────
 const SYSTEM_KNOWLEDGE = `
 OFFICE: Wera Woreda Innovation & Technology Office (ወረዳ ፈጠራና ቴክኖሎጂ ጽ/ቤት), Halaba Zone, Central Ethiopia Region.
-HEAD: Eng. Nuradini Shifa Mahamedi. PHONE: +251 926 485 325. EMAIL: wwsnit@gmail.com. FB: @werasnit.
+HEAD: Eng. Nuradini Shifa Mahamedi. PHONE: +251 927 904 461. EMAIL: atotiiulloscitech@gmail.com. FB: @werasnit.
 
 5 DIRECTORATES:
 1. ICT Infrastructure Deployment & Administration – School-Net/Woreda-Net, network maintenance, rural info centers.
@@ -310,11 +310,11 @@ Q: How to track a request? A: Save Reference Code → Home Page → "Check Reque
 Q: How many directorates? A: 5 directorates (listed above).
 Q: What are the 9 services? A: ICT Skills Training, Digital Classroom Training, E-Gov Support, Fayda Digital ID, Community Internet, Tech Support, Startup Advisory, ICT Licensing, ICT Spec & Tender Review — see /services.
 Q: How to get Fayda Digital ID or E-Gov support? A: Visit the office or open "Services" → "Fayda Digital ID Registration" / "E-Government Support".
-Q: Office address, phone, hours? A: Wera Woreda, Halaba Zone. Mon–Fri 8:30 AM–5:30 PM. Phone +251 926 485 325, email wwsnit@gmail.com.
+Q: Office address, phone, hours? A: Wera Woreda, Halaba Zone. Mon–Fri 8:30 AM–5:30 PM. Phone +251 927 904 461, email atotiiulloscitech@gmail.com.
 Q: Where to see news and videos? A: "News" in top menu → articles; scroll down for video updates.
 Q: Where do staff log in? A: "Staff Login" button in the top-right header.
 
-RULES: Answer concisely in 3-5 sentences. Match the user's language (Amharic or English). Only answer about this office. If unsure, give phone +251 926 485 325 or email wwsnit@gmail.com.
+RULES: Answer concisely in 3-5 sentences. Match the user's language (Amharic or English). Only answer about this office. If unsure, give phone +251 927 904 461 or email atotiiulloscitech@gmail.com.
 `.trim();
 
 // ─── Route ────────────────────────────────────────────────────────────────────
@@ -355,8 +355,8 @@ export const Route = createFileRoute("/api/chat")({
           return streamReply(
             fallback ??
               (lang === "am"
-                ? "ይቅርታ፣ ቁልፍ አልተዘጋጀም። ቢሮውን በ+251 926 485 325 ወይም wwsnit@gmail.com ያነጋግሩ።"
-                : "Sorry, the AI key is not configured. Contact the office at +251 926 485 325 or wwsnit@gmail.com.")
+                ? "ይቅርታ፣ ቁልፍ አልተዘጋጀም። ቢሮውን በ+251 927 904 461 ወይም atotiiulloscitech@gmail.com ያነጋግሩ።"
+                : "Sorry, the AI key is not configured. Contact the office at +251 927 904 461 or atotiiulloscitech@gmail.com.")
           );
         }
 
@@ -400,8 +400,8 @@ export const Route = createFileRoute("/api/chat")({
           if (fallback) return streamReply(fallback);
           return streamReply(
             lang === "am"
-              ? "ይቅርታ፣ አሁን ምላሽ ለመስጠት አልተቻለም። ቢሮውን በ+251 926 485 325 ወይም wwsnit@gmail.com ያነጋግሩ።"
-              : "Sorry, all AI models are unavailable right now. Please contact the office at +251 926 485 325 or wwsnit@gmail.com."
+              ? "ይቅርታ፣ አሁን ምላሽ ለመስጠት አልተቻለም። ቢሮውን በ+251 927 904 461 ወይም atotiiulloscitech@gmail.com ያነጋግሩ።"
+              : "Sorry, all AI models are unavailable right now. Please contact the office at +251 927 904 461 or atotiiulloscitech@gmail.com."
           );
         }
 

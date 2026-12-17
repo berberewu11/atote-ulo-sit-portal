@@ -58,7 +58,7 @@ export function EthioCoders() {
             <span className="eyebrow">{t(text('5 ሚሊዮን ኢትዮጵያዊ ኮደርስ', '5 MILLION ETHIOPIAN CODERS', '5M Ethiopian Coders'))}</span>
             <h2>{t(text('ኢትዮ ኮደርስ ትምህርታዊ ክህሎቶች', 'Ethio Coders Learning Tracks', 'Ethio Coders'))}</h2>
             <p>{t(text(
-              'ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ከ5 ሚሊዮን ኢትዮጵያዊ ኮደርስ ሀገራዊ ፕሮግራም ጋር በቅንጅት ይሰራል።',
+              'አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ከ5 ሚሊዮን ኢትዮጵያዊ ኮደርስ ሀገራዊ ፕሮግራም ጋር በቅንጅት ይሰራል።',
               'Wera Woreda Innovation & Technology Office partners with the 5 Million Ethiopian Coders national programme.',
               'Partnered with 5M Ethiopian Coders.',
             ))}</p>

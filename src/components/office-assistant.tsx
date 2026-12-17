@@ -22,8 +22,8 @@ type OfficeMessage = UIMessage & { translated?: LocalText };
 const MAX_INPUT = 500;
 
 const FAIL_MSG = {
-  am: "ይቅርታ፣ አሁን ምላሽ ለመስጠት አልተቻለም። ቢሮውን በ+251 926 485 325 ወይም wwsnit@gmail.com ያነጋግሩ።",
-  en: "Sorry, I can't respond right now. Please contact the office at +251 926 485 325 or wwsnit@gmail.com.",
+  am: "ይቅርታ፣ አሁን ምላሽ ለመስጠት አልተቻለም። ቢሮውን በ+251 927 904 461 ወይም atotiiulloscitech@gmail.com ያነጋግሩ።",
+  en: "Sorry, I can't respond right now. Please contact the office at +251 927 904 461 or atotiiulloscitech@gmail.com.",
 };
 
 // ─── 8 numbered quick questions ───────────────────────────────────────────────
@@ -136,8 +136,8 @@ const LOCAL_ANSWERS: Array<{ triggers: string[]; am: string; en: string }> = [
   },
   {
     triggers: ["አድራሻ", "address", "ስልክ ቁጥር", "phone number", "የስራ ሰዓ", "working hour", "location", "ሰዓት"],
-    am: "ጽ/ቤቱ የሚገኘው በሀላባ ዞን ዌራ ወረዳ ሲሆን፣ የስራ ሰዓቱ ከሰኞ እስከ አርብ ከጠዋቱ 2:30 እስከ 11:30 ነው። በስልክ +251 926 485 325 ወይም በኢሜይል wwsnit@gmail.com ማግኘት ይችላሉ።",
-    en: "The office is located in Wera Woreda, Halaba Zone. Working hours are Monday–Friday, 8:30 AM – 5:30 PM. Call +251 926 485 325 or email wwsnit@gmail.com.",
+    am: "ጽ/ቤቱ የሚገኘው በሀላባ ዞን አቶቲ ኡሎ ወረዳ ሲሆን፣ የስራ ሰዓቱ ከሰኞ እስከ አርብ ከጠዋቱ 2:30 እስከ 11:30 ነው። በስልክ +251 927 904 461 ወይም በኢሜይል atotiiulloscitech@gmail.com ማግኘት ይችላሉ።",
+    en: "The office is located in Wera Woreda, Halaba Zone. Working hours are Monday–Friday, 8:30 AM – 5:30 PM. Call +251 927 904 461 or email atotiiulloscitech@gmail.com.",
   },
   {
     triggers: ["ዜና", "ቪዲዮ", "news", "video", "ወቅታዊ", "latest", "update", "እንቅስቃሴ"],

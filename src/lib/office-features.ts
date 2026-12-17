@@ -1,4 +1,4 @@
-﻿import { z } from "zod";
+import { z } from "zod";
 import { text, featuredBookNews } from "./site-data";
 export const trainingTitle = text("የስልጠና ምዝገባ", "Training Registration", "Training Registration");
 export const assistantTitle = text("የጽ/ቤቱ AI ረዳት", "Office AI Assistant", "Office AI Assistant");
@@ -58,7 +58,7 @@ export const knowledge = [
     question: text("ጽ/ቤቱ የት ነው?", "Where is the office?", "Location?"),
     keywords: /location|where|address|የት|አድራሻ/i,
     answer: text(
-      "ጽ/ቤቱ በዌራ ወረዳ፣ ሀላባ ዞን፣ ማዕከላዊ ኢትዮጵያ ክልል ይገኛል።",
+      "ጽ/ቤቱ በአቶቲ ኡሎ ወረዳ፣ ሀላባ ዞን፣ ማዕከላዊ ኢትዮጵያ ክልል ይገኛል።",
       "The office serves Wera District in Halaba Zone, Central Ethiopia Region.",
       "Wera District, Halaba Zone.",
     ),
@@ -78,7 +78,7 @@ export const knowledge = [
     question: text("ለስልጠና እንዴት ልመዝገብ?", "Register for training?", "Training?"),
     keywords: /coders|training|course|register|ስልጠና|ኮደር|ምዝገባ|መዝገብ/i,
     answer: text(
-      "በዌራ ወረዳ ያሉ ወጣቶች፣ ተማሪዎችና የመንግስት ሰራተኞች ለኢትዮ ኮደርስና ለኢኮቴ ስልጠና [እዚህ ይመዝገቡ](/training)። ቀናትና መቀመጫዎች ገና አልተረጋገጡም፤ ምዝገባ መቀበል የመቀመጫ ዋስትና አይደለም።",
+      "በአቶቲ ኡሎ ወረዳ ያሉ ወጣቶች፣ ተማሪዎችና የመንግስት ሰራተኞች ለኢትዮ ኮደርስና ለኢኮቴ ስልጠና [እዚህ ይመዝገቡ](/training)። ቀናትና መቀመጫዎች ገና አልተረጋገጡም፤ ምዝገባ መቀበል የመቀመጫ ዋስትና አይደለም።",
       "Youth, students and civil servants in Wera can [register for ICT and Ethio Coders training](/training). Course dates and places are not confirmed; registration records your interest, not a guaranteed seat.",
       "[Register](/training)",
     ),
@@ -121,4 +121,4 @@ export function assistantFallback(question: string, language: "am" | "en") {
   return intro + "\n\n" + knowledge.filter((item) => ["hours", "location", "support", "training", "grants"].includes(item.id))
     .map((item) => item.answer[language]).join("\n\n");
 }
-export const assistantInstructions = `You are the helpful official digital assistant for Wera District Innovation & Technology Office (የዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት), in Halaba Zone, Central Ethiopia. Respond accurately in the language of the user's latest message: Amharic or English. Help with office services and general user questions, while clearly distinguishing general guidance from official office facts. Use only the verified knowledge below for office facts. Never invent dates, grant amounts, eligibility, addresses, contact details or registration guarantees. Never ask for passwords or private registration data in chat. Do not claim access to applications, private records or live updates. Use relative markdown links /training, /support, /contact, /publications where relevant. If an office fact is unknown say contact the office. Keep answers concise. Knowledge: ${knowledge.map((k) => k.answer.en).join("\n")}`;
+export const assistantInstructions = `You are the helpful official digital assistant for Wera District Innovation & Technology Office (የአቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት), in Halaba Zone, Central Ethiopia. Respond accurately in the language of the user's latest message: Amharic or English. Help with office services and general user questions, while clearly distinguishing general guidance from official office facts. Use only the verified knowledge below for office facts. Never invent dates, grant amounts, eligibility, addresses, contact details or registration guarantees. Never ask for passwords or private registration data in chat. Do not claim access to applications, private records or live updates. Use relative markdown links /training, /support, /contact, /publications where relevant. If an office fact is unknown say contact the office. Keep answers concise. Knowledge: ${knowledge.map((k) => k.answer.en).join("\n")}`;

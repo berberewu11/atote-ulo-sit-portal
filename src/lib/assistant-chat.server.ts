@@ -1,4 +1,4 @@
-﻿import { z } from "zod";
+import { z } from "zod";
 import { assistantFallback, assistantLanguage, assistantSchema, instantAnswer } from "./office-features";
 
 // Exported for test compatibility â€” the first model in the list.
@@ -96,7 +96,7 @@ OFFICE IDENTITY:
 - Full Amharic name: á‰ áˆ€áˆ‹á‰£ á‹žáŠ• á‹¨á‹Œáˆ« á‹ˆáˆ¨á‹³ áŠ¢áŠ–á‰¬áˆ½áŠ•áŠ“ á‰´áŠ­áŠ–áˆŽáŒ‚ áŒ½/á‰¤á‰µ
 - Full English name: Wera Woreda Innovation & Technology Office
 - Head: Eng. Nuradini Shifa Mahamedi (áŠ¢/áˆ­ áŠ‘áˆ¨á‹²áŠ• áˆºá‹ áˆ˜áˆáˆ˜á‹µ)
-- Phone: +251 926 485 325 | Email: wwsnit@gmail.com
+- Phone: +251 927 904 461 | Email: atotiiulloscitech@gmail.com
 - Facebook: @werasnit | Zone site: halaba.gov.et
 - Location: Wera Woreda, Halaba Zone, Central Ethiopia Region
 - Office hours: Mondayâ€“Friday, 2:30â€“11:30 Ethiopian time
@@ -127,7 +127,7 @@ ICT PURCHASE SPEC REQUEST: Submit at /support (Purchase Specification tab). Offi
 
 2019 HIGHLIGHTS: 1,024 trained; 1,372 devices maintained saving 1.8M Birr; LAN for 6 institutions; Wereda-Net to 4; 50 new + 122 renewed ICT competency certs.
 
-RULES: Polite, accurate, concise. Never invent data. Never request passwords. Unknown â†’ "contact wwsnit@gmail.com or +251 926 485 325". Use links: /support /training /contact /services /about /documents /news /publications.
+RULES: Polite, accurate, concise. Never invent data. Never request passwords. Unknown â†’ "contact atotiiulloscitech@gmail.com or +251 927 904 461". Use links: /support /training /contact /services /about /documents /news /publications.
 
 ${liveContext ? `LIVE DATA:\n${liveContext}\n\n` : ""}Reply in ${lang}.`).trim();
 }

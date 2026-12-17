@@ -9,7 +9,7 @@ export const submitTraining = createServerFn({ method: "POST" })
     const url = process.env['SUPABASE_URL'];
     const key = process.env['SUPABASE_PUBLISHABLE_KEY'] || process.env['VITE_SUPABASE_PUBLISHABLE_KEY'];
     if (!url || !key) throw new Error('Supabase configuration unavailable.');
-    const reference = `WERA-TRAIN-${crypto.randomUUID().slice(0, 12).toUpperCase()}`;
+    const reference = `ATOTE-TRAIN-${crypto.randomUUID().slice(0, 12).toUpperCase()}`;
     const res = await fetch(`${url}/rest/v1/training_registrations`, {
       method: 'POST',
       headers: {

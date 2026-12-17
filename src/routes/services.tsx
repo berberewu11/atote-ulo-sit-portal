@@ -5,7 +5,7 @@ import { useSite } from '@/components/site-shell';
 import { nav, pageHead, text, services, serviceCategories, filterServices, type ServiceItem } from '@/lib/site-data';
 
 export const Route = createFileRoute('/services')({
-  head: () => pageHead('Services Directory', 'All public ICT services offered by Wera Woreda Innovation & Technology Office — training, e-government, internet, tech support and startups.'),
+  head: () => pageHead('Services Directory', 'All public ICT services offered by Atoti Ulo Woreda Innovation & Technology Office — training, e-government, internet, tech support and startups.'),
   component: Services,
 });
 
@@ -223,8 +223,8 @@ function ServiceDetailModal({ s, onClose }: { s: ServiceItem; onClose: () => voi
                 <Link to="/support" search={{ tab: 'support' } as any} className="sd-action-primary" style={gradStyle}>
                   {t(text('አገልግሎቱን ጠይቅ', 'Request this service', 'Tajaajila gaafadhu'))}
                 </Link>
-                <a href="tel:+251926485325" className="sd-action-secondary" style={gradVar}>
-                  <Phone size={15} />+251 926 485 325
+                <a href="tel:+251 927 904 461" className="sd-action-secondary" style={gradVar}>
+                  <Phone size={15} />+251 927 904 461
                 </a>
                 <button className="sd-action-secondary" style={gradVar as React.CSSProperties} onClick={copyLink}>
                   <Copy size={15} />
@@ -282,7 +282,7 @@ function Services() {
       <section className="svp-hero">
         <span className="svp-hero-ring" aria-hidden="true" />
         <div className="svp-container">
-          <div className="svp-hero-label"><span className="svp-hero-label-line" aria-hidden="true" />{t(text('ዌራ ወረዳ · ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት', 'WERA WOREDA · INNOVATION & TECHNOLOGY OFFICE', 'Wera Woreda'))}</div>
+          <div className="svp-hero-label"><span className="svp-hero-label-line" aria-hidden="true" />{t(text('አቶቲ ኡሎ ወረዳ · ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት', 'Atoti Ulo Woreda · INNOVATION & TECHNOLOGY OFFICE', 'Atoti Ulo Woreda'))}</div>
           <h1 className="svp-hero-h1">{t(nav[6].label)}</h1>
           <p className="svp-hero-sub">{t(text('ጽ/ቤቱ ለዜጎች የሚሰጣቸው ሁሉም አገልግሎቶች።', 'All public services offered by the office.', 'Tajaajila uummataa mara.'))}</p>
         </div>
@@ -330,12 +330,12 @@ function Services() {
           <article className="svc-spotlight-card">
             <span className="eyebrow">{t(text('አዲስ ተነሳሽነት', 'NEW INITIATIVE', 'Tattaaffii Haaraa'))}</span>
             <h2>{t(text('ዲጂታል ቀበሌ', 'Digital Kebele', 'Digital Kebele'))}</h2>
-            <p>{t(text('ሁሉንም ቀበሌ ጽ/ቤቶች ዲጂታል፣ ተገናኝ፣ ወረቀት-አልባ አገልግሎት ለመስጠት ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ትልቅ ዕቅድ አለው።', 'The office is rolling out full digital connectivity and paperless service to every kebele office in Wera Woreda.', 'Waajjirri hunda kebele keessatti tajaajila dijitaalaa fi paperless baasuuf karoora guddaa qaba.'))}</p>
+            <p>{t(text('ሁሉንም ቀበሌ ጽ/ቤቶች ዲጂታል፣ ተገናኝ፣ ወረቀት-አልባ አገልግሎት ለመስጠት አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ትልቅ ዕቅድ አለው።', 'The office is rolling out full digital connectivity and paperless service to every kebele office in Atoti Ulo Woreda.', 'Waajjirri hunda kebele keessatti tajaajila dijitaalaa fi paperless baasuuf karoora guddaa qaba.'))}</p>
           </article>
           <article className="svc-spotlight-card">
             <span className="eyebrow">{t(text('አዲስ ተነሳሽነት', 'NEW INITIATIVE', 'Tattaaffii Haaraa'))}</span>
             <h2>{t(text('የወጣቶች ኢኖቬሽን ላብ', 'Youth Innovation Lab', 'Lab Kalaqa Dargaggootaa'))}</h2>
-            <p>{t(text("ወጣቶች ሃሳባቸውን ወደ ቴክኖሎጂ ምርት ለመቀየር የሚያስፈልጋቸውን ቦታ፣ ምክርና ትስስር ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ያቀርባል።", 'The office provides young innovators with space, mentorship and market linkage to turn ideas into digital products.', "Waajjirri dargaggoo kalaqaa bakka, gorsa fi waldhibdee gabaa kennuuf qophaa'e."))}</p>
+            <p>{t(text("ወጣቶች ሃሳባቸውን ወደ ቴክኖሎጂ ምርት ለመቀየር የሚያስፈልጋቸውን ቦታ፣ ምክርና ትስስር አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ያቀርባል።", 'The office provides young innovators with space, mentorship and market linkage to turn ideas into digital products.', "Waajjirri dargaggoo kalaqaa bakka, gorsa fi waldhibdee gabaa kennuuf qophaa'e."))}</p>
           </article>
         </div>
       </div>

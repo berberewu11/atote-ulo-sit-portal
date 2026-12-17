@@ -1,4 +1,4 @@
-﻿import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { GraduationCap } from "lucide-react";
 import { PageIntro } from "@/components/content";
 import { TrainingForm } from "@/components/training-form";
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/training")({
   head: () =>
     pageHead(
       "ICT & Ethio Coders Training Registration",
-      "Register your interest in digital skills and Ethio Coders courses for youth, students and civil servants in Wera District.",
+      "Register your interest in digital skills and Ethio Coders courses for youth, students and civil servants in Atoti Ulo Woreda.",
     ),
   component: Training,
 });
@@ -22,11 +22,11 @@ function Training() {
   const { course } = Route.useSearch();
   return (
     <div className="training-page">
-      <PageIntro
-        eyebrow={t(text("ዌራ · ዲጂታል ክህሎት", "WERA · DIGITAL SKILLS", "WERA"))}
+      <div className="training-only-banner"><PageIntro
+        eyebrow={t(text("አቶቲ ኡሎ · ዲጂታል ክህሎት", "ATOTI ULO · DIGITAL SKILLS", "ATOTI ULO"))}
         title={t(trainingTitle)}
-        description={t(text("ለዌራ ወረዳ ወጣቶች፣ ተማሪዎችና የመንግስት ሰራተኞች።", "For youth, students and civil servants in Wera District.", "For Wera residents."))}
-      />
+        description={t(text("ለአቶቲ ኡሎ ወረዳ ወጣቶች፣ ተማሪዎችና የመንግስት ሰራተኞች።", "For youth, students and civil servants in Atoti Ulo Woreda.", "For Atoti Ulo Woreda residents."))}
+      /></div>
       <section className="site-container page-body">
         <div className="support-layout">
           <TrainingForm preselectedCourse={course ?? undefined} />

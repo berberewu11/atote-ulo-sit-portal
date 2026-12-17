@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { nav,copy,text,pageHead } from '@/lib/site-data';
 import { supabase } from '@/integrations/supabase/client';
 
-export const Route=createFileRoute('/contact')({head:()=>pageHead('Contact Our Office','Contact Wera Woreda Innovation & Technology Office, find office hours and locate the office in Halaba Zone, Central Ethiopia Region.'),component:Contact});
+export const Route=createFileRoute('/contact')({head:()=>pageHead('Contact Our Office','Contact Atoti Ulo Woreda Innovation & Technology Office, find office hours and locate the office in Halaba Zone, Central Ethiopia Region.'),component:Contact});
 
 function Contact(){
   const {t}=useSite();
@@ -49,8 +49,8 @@ function Contact(){
   };
 
   const infoCards = [
-    { Icon:Phone,  cls:'contact-icon-phone',  title:text('ስልክ','Phone','Bilbila'),        body:<a href="tel:+251926485325">+251 926 485 325</a> },
-    { Icon:Mail,   cls:'contact-icon-email',  title:text('ኢሜይል','Email','Imeelii'),       body:<a href="mailto:wwsnit@gmail.com">wwsnit@gmail.com</a> },
+    { Icon:Phone,  cls:'contact-icon-phone',  title:text('ስልክ','Phone','Bilbila'),        body:<a href="tel:+251 927 904 461">+251 927 904 461</a> },
+    { Icon:Mail,   cls:'contact-icon-email',  title:text('ኢሜይል','Email','Imeelii'),       body:<a href="mailto:atotiiulloscitech@gmail.com">atotiiulloscitech@gmail.com</a> },
     { Icon:MapPin, cls:'contact-icon-addr',   title:text('አድራሻ','Location','Iddoo'),      body:t(text('ሀላባ ዞን፣ ማዕከላዊ ኢትዮጵያ ክልል','Halaba Zone, Central Ethiopia Region','Halaba Zoona')) },
     { Icon:Clock,  cls:'contact-icon-hours',  title:text('የስራ ሰዓት','Office hours',"Sa'aatii Hojii"), body:t(text('ሰኞ – አርብ፣ 2:30 – 11:30 የኢትዮጵያ ሰዓት','Monday – Friday, 2:30 – 11:30 Ethiopian time','Wiixata – Jimaata, 2:30 – 11:30')) },
   ] as const;
@@ -135,7 +135,7 @@ function Contact(){
         ))}
         <div className="contact-social-row">
           <span className="contact-social-label">{t(text('ማህበራዊ ሚዲያ','Social media','Social media'))}</span>
-          <a href="https://www.facebook.com/werasnit" target="_blank" rel="noreferrer" className="contact-social-chip"><Facebook size={14}/>facebook.com/werasnit</a>
+          <a href="https://www.facebook.com/AUWSITO" target="_blank" rel="noreferrer" className="contact-social-chip"><Facebook size={14}/>facebook.com/AUWSITO</a>
           <a href="https://halaba.gov.et" target="_blank" rel="noreferrer" className="contact-social-chip">halaba.gov.et</a>
         </div>
         <iframe className="contact-map" title="Halaba Zone, Central Ethiopia Region" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Halaba%20Zone%20Ethiopia&t=&z=10&ie=UTF8&iwloc=&output=embed"/>

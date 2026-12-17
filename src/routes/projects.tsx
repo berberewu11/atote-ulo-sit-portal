@@ -25,7 +25,7 @@ function Projects() {
         eyebrow={t(text('ፕሮጀክቶችና ዕቅዶች', 'PROJECTS & PLANS', 'Hojii & Karoora'))}
         title={t(text('ፕሮጀክቶች እና ዕቅዶች', 'Projects & Plans', 'Hojii & Karoora'))}
         description={t(text(
-          'ዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ለ2019 በጀት ዓመት ያቀዳቸውና ያካሄዳቸው ዋና ፕሮጀክቶች።',
+          'አቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት ለ2019 በጀት ዓመት ያቀዳቸውና ያካሄዳቸው ዋና ፕሮጀክቶች።',
           'Key ICT projects planned and executed by the Wera Woreda Innovation & Technology Office for fiscal year 2019.',
           'Hojii ICT waajjira Wera Woreda bara 2019 karoorfame fi raawwatame.'
         ))}
