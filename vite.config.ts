@@ -21,7 +21,7 @@ export default defineConfig({
         injectRegister: "auto",
         includeAssets: ["office-logo.png"],
         manifest: {
-          name: "በሀላባ ዞን የዌራ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት",
+          name: "በሀላባ ዞን የአቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት",
           short_name: "Wera InT",
           description: "Wera Woreda Innovation & Technology Office — official digital services",
           theme_color: "#1F4FB5",
