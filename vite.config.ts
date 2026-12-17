@@ -22,9 +22,9 @@ export default defineConfig({
         includeAssets: ["office-logo.png"],
         manifest: {
           name: "በሀላባ ዞን የአቶቲ ኡሎ ወረዳ ኢኖቬሽንና ቴክኖሎጂ ጽ/ቤት",
-          short_name: "Wera InT",
-          description: "Wera Woreda Innovation & Technology Office — official digital services",
-          theme_color: "#1F4FB5",
+          short_name: "ATOTE InT",
+          description: "Atoti Ulo Woreda Innovation & Technology Office — official digital services",
+          theme_color: "#0B5E63",
           background_color: "#F6FAF2",
           display: "standalone",
           start_url: "/",
